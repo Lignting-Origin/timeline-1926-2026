@@ -1,0 +1,306 @@
+{
+  "year": 2026,
+  "volume": "百年卷",
+  "edition": "2026 年卷",
+  "intro": "十二个月，十二个瞬间。",
+  "events": [
+    {
+      "id": "2026-01",
+      "year": 2026,
+      "month": 1,
+      "title": "美军突袭委内瑞拉",
+      "quote": "炮火之下，最先受苦的总是百姓。",
+      "commenter": "林素心",
+      "quoteSource": "original",
+      "summary": "当地时间1月3日凌晨，美国对委内瑞拉发动代号“绝对决心”的军事行动。美军从空中、陆地和海上同时展开打击，出动150余架飞机、涉及20个基地；委内瑞拉政府称，加拉加斯等地的军事和民用设施遭到空袭。美军参谋长联席会议主席凯恩称，行动应美国司法部要求发起，持续约5小时。委内瑞拉总统马杜罗及其夫人被美军控制，于美东时间3日3时29分被带至美军军舰，随后被送往美国纽约。美方公布了对马杜罗的毒品恐怖主义、贩毒和武器等指控，马杜罗1月5日在纽约出庭时表示不认罪；美方2020年已就相关指控起诉马杜罗，此次公布的是替代起诉书。委内瑞拉副总统罗德里格斯随后出任代总统，宣布国家进入紧急状态。1月5日，联合国安理会举行紧急会议，巴西、古巴、哥伦比亚、南非等多国代表对美国行动表示反对或谴责。",
+      "also": {
+        "label": "同月另记",
+        "text": "1月1日凌晨，瑞士瓦莱州滑雪小镇克朗-蒙大拿一家酒吧发生火灾，造成至少41人死亡。检方初步推断，火灾由插在香槟瓶上的烟花棒距天花板过近引发。"
+      },
+      "image": {
+        "src": "images/2026/01-venezuela.jpg",
+        "alt": "马杜罗被美军控制后，戴着眼罩和耳机坐在“硫磺岛”号军舰上",
+        "credit": "美国军方",
+        "dateLabel": "2026年1月3日",
+        "kind": "scene",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolas_Maduro_on_board_the_USS_Iwo_Jima.jpg",
+        "posterFocus": "50% 20%"
+      },
+      "commenterRole": "社会观察者"
+    },
+    {
+      "id": "2026-02",
+      "year": 2026,
+      "month": 2,
+      "title": "美以空袭伊朗",
+      "quote": "战争没有赢家，平民总是代价。",
+      "commenter": "沈知远",
+      "quoteSource": "original",
+      "summary": "当地时间2月28日，以色列与美国对伊朗发动联合军事打击。行动前，美军已在中东集结双航母战斗群和多架F-22隐形战斗机。以色列国防军称出动约200架战机，打击伊朗导弹发射装置和防御系统等目标，以方将行动代号称为“狮吼行动”。美方称行动旨在摧毁伊朗导弹工业并阻止其获得核武器。伊朗媒体3月1日证实，最高领袖哈梅内伊在袭击中身亡，伊朗政府宣布全国哀悼40天。据伊朗方面通报，袭击造成至少201人死亡、747人受伤。哈梅内伊自1989年起担任伊朗最高领袖。伊朗随即向以色列及中东地区美军基地和舰船发射导弹与无人机，并宣布关闭霍尔木兹海峡；巴林、卡塔尔、阿联酋等地传出爆炸声。袭击发生前两天，美伊第三轮间接谈判刚在日内瓦结束。多国对冲突升级表示担忧，呼吁各方保持克制。",
+      "also": {
+        "label": "同月另记",
+        "text": "2月6日至22日，第25届冬季奥林匹克运动会在意大利米兰和科尔蒂纳丹佩佐举行，开幕式在米兰圣西罗体育场和科尔蒂纳同步举行。"
+      },
+      "image": {
+        "src": "images/2026/02-iran.jpg",
+        "alt": "伊朗最高领袖哈梅内伊2026年2月12日发表电视讲话的资料照片",
+        "credit": "Khamenei.ir",
+        "dateLabel": "2026年2月12日",
+        "kind": "file",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_2026.02.12.jpg",
+        "posterFocus": "50% 30%"
+      },
+      "commenterRole": "中东与安全事务观察者"
+    },
+    {
+      "id": "2026-03",
+      "year": 2026,
+      "month": 3,
+      "title": "东亚共赏红月亮",
+      "quote": "同一轮月亮，照见共同的人间。",
+      "commenter": "顾青禾",
+      "quoteSource": "original",
+      "summary": "3月3日是农历正月十五元宵节。当天傍晚至夜间，一场月全食现身东亚等多地夜空，这是2026年全球唯一一次月全食。据上海天文馆预报，本次月食初亏出现在北京时间17时49分，全食阶段从19时04分持续至20时03分，食甚约在19时33分，复圆在21时17分。全食期间，月球完全进入地球本影，太阳光中波长较长的红光经地球大气折射后落到月面，使月亮呈现古铜色或暗红色，俗称“红月亮”。月食分为半影月食、月偏食和月全食，月全食时月亮并不会完全消失，而是亮度大幅减弱。本次月全食与元宵节重合，中国大部分地区在天气条件允许时可观测，澳大利亚、太平洋及美洲部分地区也能看到不同阶段。从初亏到复圆，整个过程持续约3个半小时。有天文科普人士称，元宵节与月全食相遇较为罕见，错过这次要再等46年。",
+      "also": {
+        "label": "同月另记",
+        "text": "3月15日，第98届奥斯卡奖颁奖典礼在美国洛杉矶杜比剧院举行，《一战再战》获得最佳影片等六项大奖。"
+      },
+      "image": {
+        "src": "images/2026/03-eclipse.jpg",
+        "alt": "2026年3月3日拍摄的月全食，月亮呈暗红色",
+        "credit": "Brody Wesner",
+        "dateLabel": "2026年3月3日",
+        "kind": "scene",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:March_3rd_2026_Total_Lunar_Eclipse_from_Richland,_Michigan.jpg"
+      },
+      "commenterRole": "科学记者"
+    },
+    {
+      "id": "2026-04",
+      "year": 2026,
+      "month": 4,
+      "title": "阿耳忒弥斯2号升空",
+      "quote": "向星空发问，是人类共同的少年气。",
+      "commenter": "贺远",
+      "quoteSource": "original",
+      "summary": "当地时间4月1日18时35分，美国国家航空航天局“阿耳忒弥斯2号”任务从佛罗里达州肯尼迪航天中心发射升空。发射倒计时曾在T-10分钟时短暂暂停，随后恢复；升空约8分钟后，SLS核心级主发动机关机并与飞船分离。太空发射系统（SLS）火箭搭载“猎户座”飞船，将里德·怀斯曼、维克托·格洛弗、克里斯蒂娜·科克和加拿大航天局宇航员杰里米·汉森送入太空，执行为期约10天的载人绕月飞行；这是自1972年阿波罗17号任务以来首次载人绕月飞行。4月6日，飞船在绕月飞行中达到距地球约40.7万公里的最远距离，超过阿波罗13号保持的纪录，4名宇航员成为迄今离地球最远的人类。4月10日，“猎户座”飞船在加利福尼亚州圣迭戈附近海域溅落，任务结束。按计划，宇航员在约10天里对飞船生命保障、导航和通信系统进行测试，为后续载人登月任务积累数据。",
+      "also": {
+        "label": "同月另记",
+        "text": "4月10日，中共中央总书记习近平在北京会见中国国民党主席郑丽文率领的访问团。"
+      },
+      "image": {
+        "src": "images/2026/04-artemis.jpg",
+        "alt": "NASA“阿耳忒弥斯2号”太空发射系统火箭从肯尼迪航天中心升空",
+        "credit": "NASA",
+        "dateLabel": "2026年4月1日",
+        "kind": "scene",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artemis_II_Launch_(NHQ202604010307).jpg",
+        "posterFocus": "50% 46%"
+      },
+      "commenterRole": "航天观察者"
+    },
+    {
+      "id": "2026-05",
+      "year": 2026,
+      "month": 5,
+      "title": "特朗普访问中国",
+      "quote": "两个大国，需要找到相处的分寸。",
+      "commenter": "周牧之",
+      "quoteSource": "original",
+      "summary": "应中国国家主席习近平邀请，美国总统特朗普于5月13日至15日对中国进行国事访问。这是美国总统时隔9年再次访问北京，也是中美元首继2025年10月釜山会晤后再次面对面会晤。5月14日上午，习近平在人民大会堂东门外广场为特朗普举行欢迎仪式，随后双方举行正式会谈，会谈持续超过2小时15分钟。两国元首同意将构建“中美建设性战略稳定关系”作为中美关系新定位，就中美关系和世界和平发展的重大问题深入交换意见，达成一系列共识。随特朗普访华的还有特斯拉、苹果、英伟达等企业的十余位美国企业家，他们参加了会谈。两国元首还就中东局势、乌克兰危机、朝鲜半岛等重大国际和地区问题交换意见，当天共同参观天坛并出席欢迎宴会。双方同意相互支持办好亚太经合组织领导人非正式会议和二十国集团峰会。",
+      "also": {
+        "label": "同月另记",
+        "text": "5月1日，阿联酋退出石油输出国组织（欧佩克）及“欧佩克+”的决定生效，阿联酋于4月28日宣布这一决定。"
+      },
+      "image": {
+        "src": "images/2026/05-trump-china.jpg",
+        "alt": "习近平与特朗普在北京人民大会堂东门外广场握手",
+        "credit": "The White House / Daniel Torok",
+        "dateLabel": "2026年5月14日",
+        "kind": "scene",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Donald_Trump_visit_to_China,_May_2026_P20260514DT-0820_(cropped).jpg",
+        "posterFocus": "50% 16%"
+      },
+      "commenterRole": "国际时事评论员"
+    },
+    {
+      "id": "2026-06",
+      "year": 2026,
+      "month": 6,
+      "title": "美加墨世界杯开幕",
+      "quote": "球场上的欢呼，不分语言和国界。",
+      "commenter": "阿木",
+      "quoteSource": "original",
+      "summary": "当地时间6月11日，2026年国际足联世界杯在墨西哥城体育场（阿兹特克体育场）开幕。世界杯自1930年创办，本届是首次由美国、加拿大和墨西哥三国联合举办，也是首次扩军至48支球队。开幕式上进行了具有墨西哥特色的文艺表演，现场观众坐满看台。开幕式后进行了揭幕战，东道主墨西哥队以2比0战胜南非队。墨西哥曾于1970年和1986年两次举办世界杯，阿兹特克体育场也承办过这两届赛事的决赛。本届赛事在三国16座城市进行104场比赛，决赛定于7月19日举行。48队赛制增加了比赛场次和参赛队伍，也让赛程安排、球员负荷与赛事安保面临新的考验。",
+      "also": {
+        "label": "同月另记",
+        "text": "6月12日，SpaceX在纳斯达克交易所上市，股票代码SPCX，发行价每股135美元，对应估值约1.77万亿美元，募资约750亿美元，为美股史上最大规模IPO；上市首日收涨逾19%，总市值超过2万亿美元。"
+      },
+      "image": {
+        "src": "images/2026/06-worldcup.jpg",
+        "alt": "2026年美加墨世界杯开幕式在墨西哥城体育场举行，看台上坐满观众",
+        "credit": "Omar David Sandoval Sida",
+        "dateLabel": "2026年6月11日",
+        "kind": "scene",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conclusion_of_the_2026_World_Cup_Opening_Ceremony.jpg"
+      },
+      "commenterRole": "体育评论员"
+    },
+    {
+      "id": "2026-07",
+      "year": 2026,
+      "month": 7,
+      "title": "美国建国250周年",
+      "quote": "一个国家的分量，最终在人民身上。",
+      "commenter": "唐未",
+      "quoteSource": "original",
+      "summary": "7月4日是美国《独立宣言》发表250周年纪念日。1776年7月4日，大陆会议通过《独立宣言》，宣布北美十三个殖民地脱离英国统治；2026年，美国迎来建国250周年。全美多地举行游行、音乐会、烟花表演等活动，官方纪念机构“America250”安排了贯穿全年的纪念项目。在华盛顿国家广场，主办方“Freedom 250”举办“向美国致敬”庆祝活动，特朗普总统发表讲话。据美国媒体报道，当天的庆祝活动还包括飞行表演和音乐会，吸引大批民众前往国家广场观看。据主办方介绍，活动包括军机飞行表演、音乐会等，当晚燃放约85万发烟花，燃放点分布在国家广场和波托马克河沿线10处，持续约40分钟。1870年，美国国会将独立日定为联邦假日；1938年，独立日成为带薪联邦假日。",
+      "also": {
+        "label": "同月另记",
+        "text": "7月9日，伊朗在东北部圣城马什哈德为哈梅内伊举行安葬仪式；此前德黑兰和库姆分别举行了送葬仪式。"
+      },
+      "image": {
+        "src": "images/2026/07-america250.jpg",
+        "alt": "2026年7月4日美国建国250周年，华盛顿国家广场燃放烟花，远处为杰斐逊纪念堂",
+        "credit": "U.S. Department of the Interior / Andrew King",
+        "dateLabel": "2026年7月4日",
+        "kind": "scene",
+        "license": "Public Domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Freedom_250_July_4th_Airshow_and_Fireworks_on_the_National_Mall,_Washington,_D.C._in_2026_-_80.jpg"
+      },
+      "commenterRole": "文化与时事评论员"
+    },
+    {
+      "id": "2026-08",
+      "year": 2026,
+      "month": 8,
+      "title": "三国签署麦加防务协议",
+      "quote": "真正的安全，是共同的安全。",
+      "commenter": "沈知远",
+      "quoteSource": "original",
+      "summary": "8月7日，沙特阿拉伯、土耳其和巴基斯坦三国领导人在沙特麦加签署《麦加共同防务协议》，并发表联合声明，宣布建立集体防御合作机制。沙特王储兼首相穆罕默德、土耳其总统埃尔多安、巴基斯坦总理夏巴兹·谢里夫出席签字仪式。协议规定，对三国中任何一国的武装攻击应被视为对全部三国的攻击；三国将在情报交换、联合军事演习、防空协同和国防工业等领域深化合作，并设立政治—军事协调委员会。三方强调，协议属纯粹防御性质，不针对任何第三方，不取代各国此前承担的国际条约义务，土耳其作为北约成员国的义务不受影响；机制向地区国家开放。三国此前已有双边防务合作基础：2025年9月，沙特与巴基斯坦签署共同战略防御协议，土耳其与巴基斯坦、沙特也长期开展联合演习和国防工业合作。巴基斯坦是三国中唯一拥有核武器的国家，土耳其则是北约成员国。部分国际媒体将其称作“伊斯兰版北约”的雏形；沙特外交副大臣表示，协议无意打造军事轴心或推动军备竞赛。协议完整文本尚未对外公开，分析人士认为其实际运作仍有待观察。",
+      "image": {
+        "src": "images/2026/08-mecca.jpg",
+        "alt": "沙特王储穆罕默德、土耳其总统埃尔多安和巴基斯坦总理夏巴兹在麦加签署《麦加共同防务协议》",
+        "credit": "沙特通讯社（SPA）",
+        "dateLabel": "2026年8月7日",
+        "kind": "scene",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:الأمير_محمد_بن_سلمان_يوقّع_اتفاقية_حلف_مكة_الدفاعي_بحضور_أردوغان_وشهباز_شريف_في_قصر_الصفا_بمكة_المكرمة_(1448هـ_-_2026م).jpg",
+        "posterFocus": "50% 56%"
+      },
+      "commenterRole": "中东与安全事务观察者"
+    },
+    {
+      "id": "2026-09",
+      "year": 2026,
+      "month": 9,
+      "title": "格陵兰危机收场",
+      "quote": "小国的命运，不该由大国定价。",
+      "commenter": "陈屿",
+      "quoteSource": "original",
+      "summary": "9月22日，美国、丹麦和格陵兰自治政府签署安全防卫协议，对1951年美丹防务协定作出修订和补充。根据协议，美国可在格陵兰设立新的防务区域，并对现有皮图菲克太空基地进行现代化更新扩建；协议没有设定终止期限。格陵兰是丹麦的自治领地，国防和外交事务主要由丹麦负责。格陵兰岛地处北极，战略位置重要，美国自二战以来在岛上保持军事存在。2026年初，美国总统特朗普多次表示希望获得格陵兰岛，并宣布对丹麦、挪威、瑞典、法国、德国、英国、荷兰和芬兰等欧洲八国加征关税，直到相关方就“购买格陵兰岛”达成协议，引发丹麦、格陵兰自治政府和欧洲多国反对，跨大西洋关系紧张。1月下旬，特朗普称与北约秘书长吕特就格陵兰问题达成“未来协议框架”，原定2月1日生效的关税被推迟。丹麦议会随后通过涉格陵兰防务协议议案。",
+      "also": {
+        "label": "同月另记",
+        "text": "9月5日，德国伊萨尔航天公司的“光谱”运载火箭从挪威安岛发射场升空并成功入轨，成为首枚从欧洲大陆入轨的运载火箭。"
+      },
+      "image": {
+        "src": "images/2026/09-greenland.jpg",
+        "alt": "2026年1月17日，哥本哈根民众举着丹麦和格陵兰旗帜游行，抗议美国对格陵兰的主张",
+        "credit": "Jens Cederskjold",
+        "dateLabel": "2026年1月17日",
+        "kind": "file",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hands_off_Greenland_protests,_Copenhagen,_2026.jpg"
+      },
+      "commenterRole": "国际关系观察者"
+    },
+    {
+      "id": "2026-10",
+      "year": 2026,
+      "month": 10,
+      "title": "苹果市值破5万亿",
+      "quote": "市值是刻度，创新才是温度。",
+      "commenter": "梁知行",
+      "quoteSource": "original",
+      "summary": "10月15日，美国苹果公司股价收涨0.5%，报342.96美元，收盘市值首次站上5万亿美元，成为继英伟达之后全球第二家收盘市值突破5万亿美元的上市公司。苹果公司1980年上市，总部位于加利福尼亚州库比蒂诺；英伟达此前已率先突破5万亿美元市值。此前苹果市值曾多次在盘中触及5万亿美元，但均未能在收盘时守住。市场分析认为，投资者对苹果新一轮产品周期、首款折叠屏iPhone以及智能家居生态的预期，是推动股价上涨的重要因素。2026年8月31日，蒂姆·库克卸任苹果首席执行官，硬件工程高级副总裁约翰·特努斯接任。库克任期内，苹果市值增长约13倍，服务业务年收入从约100亿美元升至超过1000亿美元。",
+      "also": {
+        "label": "同月另记",
+        "text": "10月6日，派拉蒙天舞公司宣布完成对华纳兄弟探索公司价值约1100亿美元的收购，新公司简称“天舞”，旗下包括派拉蒙、华纳兄弟制片厂、Paramount+、HBO Max以及CNN和CBS新闻部。"
+      },
+      "image": {
+        "src": "images/2026/10-apple.jpg",
+        "alt": "苹果公司总部Apple Park的航拍照片",
+        "credit": "Daniel L. Lu",
+        "dateLabel": "2018年4月15日",
+        "kind": "file",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Apple_Park_dllu.jpg"
+      },
+      "commenterRole": "经济与科技评论员"
+    },
+    {
+      "id": "2026-11",
+      "year": 2026,
+      "month": 11,
+      "title": "民主党赢回两院",
+      "quote": "选票会说话，生活才是考题。",
+      "commenter": "周牧之",
+      "quoteSource": "original",
+      "summary": "当地时间11月3日，美国举行中期选举，改选全部435个众议院席位、35个参议院席位和36个州长职位。据美国媒体统计，民主党在众议院获得260席，共和党获得175席；在参议院，民主党取得54席（含两名加入民主党党团的独立议员），夺回多数，并从共和党手中翻转至少7个席位，包括南卡罗来纳和得克萨斯等州。民主党还翻转至少5个州的州长职位，并在得克萨斯、佐治亚、堪萨斯、缅因等州取得突破。这是民主党自1993年以来首次在众议院取得至少260席。中期选举通常被视为对现任总统的民意检验；结果意味着特朗普政府推动立法将面临国会阻力，民主党也可利用传唤权和调查权对政府展开监督。",
+      "also": {
+        "label": "同月另记",
+        "text": "11月12日，微软公司Microsoft 365多项核心云服务发生全球性故障，Outlook、Exchange Online、Teams、SharePoint等在全世界范围宕机，数百万用户超过12小时无法访问电子邮件。"
+      },
+      "image": {
+        "src": "images/2026/11-ivotd.jpg",
+        "alt": "2026年11月3日美国中期选举投票日，佛罗里达州棕榈滩县的“我已投票”贴纸",
+        "credit": "Gatorfan252525",
+        "dateLabel": "2026年11月3日",
+        "kind": "scene",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22I_Voted%22_Sticker_from_Palm_Beach_County_during_the_2026_Midterm_Elections.jpg"
+      },
+      "commenterRole": "国际时事评论员"
+    },
+    {
+      "id": "2026-12",
+      "year": 2026,
+      "month": 12,
+      "title": "金正恩国事访华",
+      "quote": "邻居之间，安稳最难得。",
+      "commenter": "林素心",
+      "quoteSource": "original",
+      "summary": "12月1日至3日，朝鲜劳动党总书记、国务委员长金正恩对中国进行国事访问。这是金正恩执政以来首次对华国事访问。12月1日下午，中共中央总书记、国家主席习近平在人民大会堂同金正恩举行会谈。会谈前，习近平和夫人彭丽媛为金正恩和夫人李雪主举行欢迎仪式，天安门广场鸣放礼炮21响，金正恩在习近平陪同下检阅中国人民解放军仪仗队。当晚，习近平和彭丽媛为金正恩夫妇举行欢迎宴会并共同观看文艺演出。双方就中朝关系、经贸合作、跨境基础设施建设和共同关心的国际和地区问题交换意见。金正恩表示，此访是他时隔半年再次访华；今年6月，习近平曾对朝鲜进行国事访问，双方互派高级别团组纪念《中朝友好合作互助条约》签订65周年，连接两国的新鸭绿江大桥已开通。12月2日至3日，金正恩在中共中央政治局常委、全国政协主席王沪宁陪同下访问天津，参观天津规划展览馆、天津港、古文化街和当地企业。",
+      "image": {
+        "src": "images/2026/12-kim.jpg",
+        "alt": "金正恩2026年3月在平壤出席会议的资料照片",
+        "credit": "白通社（BelTA）",
+        "dateLabel": "2026年3月26日",
+        "kind": "file",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_(2026).jpg",
+        "posterFocus": "50% 20%"
+      },
+      "commenterRole": "社会观察者"
+    }
+  ]
+}

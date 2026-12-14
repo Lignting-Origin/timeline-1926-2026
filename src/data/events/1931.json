@@ -1,0 +1,320 @@
+{
+  "year": 1931,
+  "volume": "百年卷",
+  "edition": "1931 年卷",
+  "intro": "水灾未退，沈阳的炮声又起。",
+  "events": [
+    {
+      "id": "1931-01",
+      "year": 1931,
+      "month": 1,
+      "title": "城市之光首映",
+      "quote": "没有一句台词，流浪汉的尊严却听得见。",
+      "commenter": "方未",
+      "commenterRole": "文艺评论员",
+      "quoteSource": "original",
+      "summary": "1931年1月30日，查理·卓别林自编自导自演的电影《城市之光》在洛杉矶首映。影片讲述流浪汉夏尔洛爱上一位卖花的盲女，为了给她筹钱治病而四处打工、参加拳赛，最终入狱的故事。此时有声电影已经兴起，但卓别林坚持将影片拍成默片，并为影片创作了配乐；影片的配乐由卓别林亲自创作，全片以音乐和动作代替对白。首映式上，物理学家阿尔伯特·爱因斯坦携夫人出席，成为媒体焦点。影片上映后获得评论界和观众的广泛好评，被视为卓别林最有代表性的作品之一，至今仍常被列入影史最佳影片榜单。卓别林在片中延续了夏尔洛的流浪汉形象，影片的结尾成为电影史上的经典段落；该片也是卓别林后期创作的代表作。卓别林1889年生于伦敦，1913年赴美发展，1972年获奥斯卡荣誉奖，1977年去世。",
+      "also": {
+        "label": "同月另记",
+        "text": "1月17日，柔石、殷夫、胡也频、冯铿、李伟森五位左翼作家在上海被国民党当局逮捕，同时被捕的还有何孟雄等中共干部。"
+      },
+      "image": {
+        "src": "images/1931/01.jpg",
+        "alt": "查理·卓别林，1931年1月其自编自导自演的《城市之光》在洛杉矶首映（资料照片）",
+        "credit": "Strauss-Peyton Studio",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1931-02",
+      "year": 1931,
+      "month": 2,
+      "title": "左联五烈士遇害",
+      "quote": "五个年轻的名字，被枪声钉进了文学史。",
+      "commenter": "唐未",
+      "commenterRole": "文化与时评评论员",
+      "quoteSource": "original",
+      "summary": "1931年1月17日，柔石、殷夫、胡也频、冯铿、李伟森等左翼作家在上海被国民党当局逮捕；2月7日，他们被秘密杀害于上海龙华，史称“左联五烈士”。五人都是中国左翼作家联盟成员，遇害时平均年龄不到30岁，其中柔石著有《二月》《为奴隶的母亲》，胡也频著有《到莫斯科去》等。据记载，他们被押至龙华淞沪警备司令部刑场，遭集体枪杀。同时遇害的还有何孟雄、林育南等中共干部和革命者，后来被称为“龙华二十四烈士”。鲁迅闻讯后写下《中国无产阶级革命文学和前驱的血》等文，1933年又作《为了忘却的记念》悼念他们。左联五烈士的遇害，是中国现代文学史上的重大损失，也促使更多青年投身左翼文化运动，他们的作品和事迹后来被编入文学史和教科书。左联机关刊物《前哨》曾出版“纪念战死者专号”，刊登鲁迅等人的悼念文章。",
+      "also": {
+        "label": "同月另记",
+        "text": "2月10日，新德里举行落成典礼，正式成为英属印度首府；新德里由英国建筑师埃德温·鲁琴斯等人规划建设。"
+      },
+      "image": {
+        "src": "images/1931/02.jpg",
+        "alt": "鲁迅，中国左翼作家联盟的旗手，曾撰文纪念左联五烈士（资料照片）",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:LuXun1930.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1931-03",
+      "year": 1931,
+      "month": 3,
+      "title": "甘地欧文协定签署",
+      "quote": "谈判桌旁坐下，反抗换了一种节奏。",
+      "commenter": "林素心",
+      "commenterRole": "社会观察者",
+      "quoteSource": "original",
+      "summary": "1931年3月5日，印度民族独立运动领袖甘地与英国驻印度总督欧文勋爵在新德里签订协定，史称《甘地—欧文协定》。此前，甘地于1930年发动食盐进军和非暴力不合作运动，英国当局逮捕了甘地及数万名国大党人。1931年1月，甘地获释，随后与欧文举行多次谈判。协定规定：国大党暂停非暴力不合作运动，英国当局释放未犯暴力罪行的政治犯，允许沿海居民自制食盐；甘地则同意参加在伦敦举行的圆桌会议。协定签订后，国大党在卡拉奇年会上予以确认，印度局势暂时缓和。协定受到部分印度民族主义者批评，认为让步过多；但它是甘地非暴力抵抗运动的重要成果，使印度独立运动获得与英国政府直接谈判的地位。1931年9月，甘地赴伦敦出席第二次圆桌会议；英国政府则希望通过谈判稳住印度局势。",
+      "also": {
+        "label": "同月另记",
+        "text": "3月31日，尼加拉瓜首都马那瓜发生地震，据记载约2000人死亡，城市大部分被毁。"
+      },
+      "image": {
+        "src": "images/1931/03.jpg",
+        "alt": "1931年甘地在伦敦的影棚肖像（资料照片）",
+        "credit": "Elliott & Fry",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1931-04",
+      "year": 1931,
+      "month": 4,
+      "title": "西班牙第二共和国成立",
+      "quote": "马德里街头旗帜变了，王冠落地无声。",
+      "commenter": "周牧之",
+      "commenterRole": "国际时事评论员",
+      "quoteSource": "original",
+      "summary": "1931年4月12日，西班牙举行市政选举，共和派在主要城市取得胜利；两天后，西班牙第二共和国在马德里宣告成立，国王阿方索十三世离开西班牙流亡国外。此前，西班牙由普里莫·德·里维拉将军独裁统治（1923—1930）和贝伦格尔政府相继执政，君主制因经济困难和政治腐败日益不得人心。共和国成立后，临时政府由尼塞托·阿尔卡拉-萨莫拉领导，推行土地改革、政教分离、地方自治和普选等改革；同年12月，制宪议会通过新宪法，确立共和制度并赋予妇女选举权。共和国成立后，加泰罗尼亚等地区获得自治地位，但土地改革和教会问题激化了社会矛盾。西班牙第二共和国持续至1939年，内战结束后被佛朗哥政权取代。国王阿方索十三世未正式退位，但再未返回西班牙，1941年在罗马去世。",
+      "also": {
+        "label": "同月另记",
+        "text": "4月，国民党军对江西中央苏区发动第二次“围剿”，至5月底被红一方面军打破。"
+      },
+      "image": {
+        "src": "images/1931/04.jpg",
+        "alt": "尼塞托·阿尔卡拉-萨莫拉，1931年西班牙第二共和国成立后任临时政府总理（资料照片）",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Retrato_oficial_de_Niceto_Alcal%C3%A1-Zamora.png",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1931-05",
+      "year": 1931,
+      "month": 5,
+      "title": "皮卡尔飞入平流层",
+      "quote": "一万五千米之上，人类第一次摸到平流层。",
+      "commenter": "顾青禾",
+      "commenterRole": "科学记者",
+      "quoteSource": "original",
+      "summary": "1931年5月27日，瑞士物理学家奥古斯特·皮卡尔与助手保罗·基普费尔乘坐密闭吊舱的氢气球，从德国奥格斯堡起飞，上升至约15781米的高空，首次进入平流层。皮卡尔生于1884年，曾任布鲁塞尔自由大学教授，长期研究宇宙射线。20世纪初，科学家已通过气球探测发现高空存在来自宇宙的射线，但载人气球进入平流层面临低温、低压和缺氧等危险。为了测量高空宇宙射线，他设计了密封的球形吊舱，以承受高空低压和低温；这次飞行中，两人收集了上层大气的数据，并测量了宇宙射线。皮卡尔随后又进行了多次平流层飞行，1932年8月再创约16200米的升空纪录。他的探索为高空飞行和后来的深海潜水器研究奠定了基础；其子雅克·皮卡尔后来也从事深海探险，1960年乘“的里雅斯特号”深潜马里亚纳海沟。",
+      "also": {
+        "label": "同月另记",
+        "text": "5月1日，纽约帝国大厦落成，共102层，高381米，为当时世界最高建筑。"
+      },
+      "image": {
+        "src": "images/1931/05.jpg",
+        "alt": "瑞士物理学家奥古斯特·皮卡尔（资料照片）",
+        "credit": "Planet News (Agence de presse). Agence photographique (commanditaire)",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auguste_Piccard.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1931-06",
+      "year": 1931,
+      "month": 6,
+      "title": "1931年江淮大水",
+      "quote": "洪水漫过堤坝，先被淹没的是穷人的屋顶。",
+      "commenter": "宋知微",
+      "commenterRole": "环境与气候记者",
+      "quoteSource": "original",
+      "summary": "1931年6月至8月，长江、淮河流域连降暴雨，江河水位暴涨，湖北、湖南、江西、安徽、江苏等省大片地区被洪水淹没。武汉三镇被淹，汉口市区一片泽国；8月25日，江苏高邮湖堤坝决口，里下河地区被淹。据记载，汉口一度断水断电，灾民露宿堤上，等待救济。据金陵大学调查，洪水发生后100天内约有15万人溺亡；由于灾后饥荒和疫病，死亡人数更高，各方估计从数十万到数百万不等。国民政府设立救济水灾委员会，社会各界开展赈灾，但灾区疫病流行，大量灾民流离失所。这场水灾是20世纪死亡人数最多的自然灾害之一，也暴露了当时中国水利设施的薄弱和救灾能力的不足。灾后，国民政府对水利建设有所重视，在部分地区整修堤防，但受限于财力和战乱，水利设施的改善有限。",
+      "also": {
+        "label": "同月另记",
+        "text": "6月23日至7月1日，美国飞行员威利·波斯特与领航员哈罗德·加蒂驾驶单引擎飞机完成首次环球飞行，历时8天15小时51分。"
+      },
+      "image": {
+        "src": "images/1931/06.jpg",
+        "alt": "1931年8月，中国洪水中的灾民（德国联邦档案馆藏）",
+        "credit": "新浪博客「武汉一中老校友」（轉載讀者稿件）",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hankow_city_hall.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1931-07",
+      "year": 1931,
+      "month": 7,
+      "title": "万宝山事件",
+      "quote": "一条水渠的争执，被写成了一场战争的前奏。",
+      "commenter": "宋知微",
+      "commenterRole": "环境与气候记者",
+      "quoteSource": "original",
+      "summary": "1931年7月1日，在吉林省长春县万宝山（今属吉林省），朝鲜移民为引水灌田而开渠，与中国当地农民发生冲突；日本驻长春领事馆警察以保护朝鲜人为名介入，与中国农民对峙。朝鲜移民自19世纪末起陆续迁入中国东北，在日本殖民朝鲜后移民增多；日本方面则利用侨民问题扩大在东北的势力。事件经日本和朝鲜报纸渲染后，朝鲜半岛自7月初起爆发排华暴动，据记载造成百余名华侨死亡、数百人受伤，大量华侨商铺和房屋被毁。事件发生后，中国各地成立反日会，抵制日货；中国政府向日本提出抗议，日本方面则借机宣扬“满蒙危机”。万宝山事件与随后的中村事件一起，使中日关系进一步紧张，被视为九一八事变的前奏之一。日本关东军随后借万宝山事件和中村事件大造舆论，为武装侵占东北制造借口；中国东北当局则尽力避免事态扩大。",
+      "also": {
+        "label": "同月另记",
+        "text": "7月，国民党军对江西中央苏区发动第三次“围剿”，至9月中旬被红一方面军打破。"
+      },
+      "image": {
+        "src": "images/1931/07.jpg",
+        "alt": "1931年7月，万宝山事件中朝鲜农民修建的引水渠（历史照片）",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flume_at_Wangpaoshan,_constructed_by_Koreans%27_efforts.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1931-08",
+      "year": 1931,
+      "month": 8,
+      "title": "英国国民内阁成立",
+      "quote": "削减开支的账，先由失业者来付。",
+      "commenter": "梁知行",
+      "commenterRole": "经济与科技评论员",
+      "quoteSource": "original",
+      "summary": "1931年8月24日，英国工党政府因应对财政危机方案分歧而辞职，首相拉姆齐·麦克唐纳在国王乔治五世授意下，组成由工党、保守党和自由党部分成员参加的“国民内阁”。此前，受大萧条影响，英国失业人数激增，政府财政赤字扩大；以梅为首的国家开支委员会建议大幅削减公共开支，包括失业救济金。工党内部和工会强烈反对削减失业救济，麦克唐纳与工党多数意见决裂，率少数支持者加入国民内阁。据记载，国王乔治五世在危机中主张组成跨党派政府，以稳定金融市场。国民内阁随后推动削减开支，工党则开除麦克唐纳等人，另选领袖；麦克唐纳则被许多工党支持者斥为“叛徒”。1931年10月大选，国民内阁获得压倒性胜利，麦克唐纳继续担任首相。国民内阁成立后，英国于9月21日放弃金本位制，英镑贬值，1932年又实行保护关税，经济政策出现重大转折。",
+      "also": {
+        "label": "同月另记",
+        "text": "8月25日，江苏高邮湖堤坝决口，里下河地区大片农田被淹，灾情扩大。"
+      },
+      "image": {
+        "src": "images/1931/08.jpg",
+        "alt": "英国首相拉姆齐·麦克唐纳（资料照片）",
+        "credit": "Walter Stoneman",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:J._Ramsay_MacDonald_LCCN2014715885_(cropped).jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1931-09",
+      "year": 1931,
+      "month": 9,
+      "title": "九一八事变",
+      "quote": "柳条湖的一声爆炸，东北的大门被炸开。",
+      "commenter": "程野",
+      "commenterRole": "军事观察者",
+      "quoteSource": "original",
+      "summary": "1931年9月18日晚，日本关东军参谋人员在沈阳北郊柳条湖附近炸毁了南满铁路的一段路轨，随后反诬中国军队所为，并以此为借口向中国东北军驻地北大营和沈阳城发动进攻。这就是九一八事变。据记载，爆炸威力有限，列车随后仍通过该路段；关东军参谋板垣征四郎、石原莞尔等人策划了这起行动。当时中国东北军主力不在沈阳，中国方面此前指示避免与日军冲突，日军于9月19日占领沈阳。此后，日军迅速扩大侵略，占领辽宁、吉林、黑龙江大部；1932年2月占领哈尔滨，3月扶持成立“满洲国”。九一八事变是日本大规模侵华的开始，也被视为中国人民十四年抗战的起点；事变后，全国抗日救亡运动兴起，国际联盟虽派李顿调查团调查，但未能制止日本侵略。此后，东北各地组织抗日义勇军，部分东北军部队也自发抵抗。",
+      "also": {
+        "label": "同月另记",
+        "text": "9月19日，英国宣布放弃金本位制，英镑汇率随之下跌，国际金融体系受到冲击。"
+      },
+      "image": {
+        "src": "images/1931/09.jpg",
+        "alt": "1931年9月18日，日本人员在柳条湖铁路爆炸现场察看（历史照片）",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:193109_mukden_incident_railway_sabotage.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1931-10",
+      "year": 1931,
+      "month": 10,
+      "title": "爱迪生逝世",
+      "quote": "一千多项专利留在人间，灯还亮着。",
+      "commenter": "梁知行",
+      "commenterRole": "经济与科技评论员",
+      "quoteSource": "original",
+      "summary": "1931年10月18日，美国发明家托马斯·阿尔瓦·爱迪生在新泽西州西奥兰治的家中去世，享年84岁。爱迪生一生获得1093项美国专利，涉及留声机、白炽电灯、电影摄影机、碱性蓄电池等，并建立了世界上第一座集中供电的发电厂和工业研究实验室。1879年，他制成可长时间使用的碳丝白炽灯；1882年，纽约珍珠街发电厂投入运营。爱迪生晚年仍从事发明和经营，去世前仍在研究橡胶来源。爱迪生与特斯拉、西屋电气支持的交流电系统展开竞争，最终交流电成为远距离输电的主流，但他在直流电和电力设备上的贡献仍被广泛认可。爱迪生一生兴趣广泛，晚年还与福特、费尔斯通合作研究橡胶植物，试图为美国寻找天然橡胶的替代来源。爱迪生去世后，美国总统胡佛发表声明表示哀悼，各界人士纷纷纪念这位发明家。",
+      "also": {
+        "label": "同月另记",
+        "text": "10月24日，连接纽约曼哈顿与新泽西的乔治·华盛顿大桥落成，主跨1067米，为当时世界最长悬索桥。"
+      },
+      "image": {
+        "src": "images/1931/10.jpg",
+        "alt": "托马斯·爱迪生（约1922年资料照片）",
+        "credit": "Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1931-11",
+      "year": 1931,
+      "month": 11,
+      "title": "中华苏维埃共和国成立",
+      "quote": "瑞金的山坳里，一个共和国挂出了招牌。",
+      "commenter": "江砚",
+      "commenterRole": "历史写作者",
+      "quoteSource": "original",
+      "summary": "1931年11月7日，中华工农兵苏维埃第一次全国代表大会在江西瑞金叶坪开幕，来自各苏区和红军的代表出席。大会通过《中华苏维埃共和国宪法大纲》以及土地法、劳动法、红军问题等决议案，宣告成立中华苏维埃共和国临时中央政府，选举产生中央执行委员会。大会还通过土地法、劳动法等法令，规定没收地主土地分给农民、实行八小时工作制等。11月27日，中央执行委员会举行第一次会议，选举毛泽东为主席，项英、张国焘为副主席；随后设立外交、军事、财政、土地、教育等人民委员会，以瑞金为首都。中华苏维埃共和国是中国共产党建立的最早的全国性政权，控制区域以赣南、闽西为中心，后因第五次反“围剿”失败，中央红军于1934年10月开始长征。1937年9月，中华苏维埃共和国临时中央政府西北办事处改称陕甘宁边区政府，苏维埃政权形式随之结束。",
+      "also": {
+        "label": "同月另记",
+        "text": "11月4日，马占山部在黑龙江嫩江桥奋起抵抗日军进攻，江桥抗战爆发，马占山成为全国闻名的抗日将领。"
+      },
+      "image": {
+        "src": "images/1931/11.jpg",
+        "alt": "江西瑞金沙洲坝革命旧址，中华苏维埃共和国临时中央政府曾在此办公（资料照片）",
+        "credit": "Chinese Soviet Republic",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1931_military_parade_of_formation_of_Chinese_Soviet_Republic.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1931-12",
+      "year": 1931,
+      "month": 12,
+      "title": "威斯敏斯特法令",
+      "quote": "王冠还在，自治领不再需要伦敦点头。",
+      "commenter": "陈屿",
+      "commenterRole": "国际关系观察者",
+      "quoteSource": "original",
+      "summary": "1931年12月11日，英国议会通过《威斯敏斯特法令》，并经英王乔治五世御准。法令确认加拿大、澳大利亚、新西兰、南非、爱尔兰自由邦和纽芬兰等自治领在内政和外交上完全独立，与英国地位平等，不再受英国议会立法的约束，仅以共同效忠英王为纽带；各自治领议会拥有域外立法权，英国议会不得再为自治领立法，除非自治领要求。法令因英国议会所在地威斯敏斯特而得名。法令落实了1926年帝国会议《贝尔福宣言》的原则，被视为英联邦形成的法律基础。各自治领随后陆续批准，加拿大、南非、爱尔兰自由邦等较早批准，澳大利亚和新西兰则在1940年代才正式接受。法令并未改变各自治领对英王的共同效忠，英王仍是各自治领的国家元首，由总督代表。此后，英联邦逐渐取代英帝国，成为英国与自治领、前殖民地之间的新型联合体。",
+      "also": {
+        "label": "同月另记",
+        "text": "12月15日，蒋介石辞去国民政府主席兼行政院长职务，通电下野；林森代理国民政府主席。"
+      },
+      "image": {
+        "src": "images/1931/12.jpg",
+        "alt": "英王乔治五世（资料照片）",
+        "credit": "Bassano Ltd",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:King_George_1923_LCCN2014715558_(cropped).jpg",
+        "posterFocus": "50% 22%"
+      }
+    }
+  ]
+}

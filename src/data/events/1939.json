@@ -1,0 +1,320 @@
+{
+  "year": 1939,
+  "volume": "百年卷",
+  "edition": "1939 年卷",
+  "intro": "世界大战的帷幕，在这一年拉开。",
+  "events": [
+    {
+      "id": "1939-01",
+      "year": 1939,
+      "month": 1,
+      "title": "巴塞罗那陷落",
+      "quote": "一座城市的陷落，让一场内战走向终点。",
+      "commenter": "周牧之",
+      "commenterRole": "国际时事评论员",
+      "quoteSource": "original",
+      "summary": "1939年1月26日，西班牙内战中，佛朗哥领导的国民军攻入巴塞罗那。此前，国民军在意大利军队配合下于1938年12月下旬发起加泰罗尼亚攻势，共和国军队抵抗微弱，未能组织有效防御；共和国方面寄希望于国际干预，但英法等国奉行不干涉政策，共和国长期得不到足够的外援。1月23日，共和国中央政府与加泰罗尼亚自治政府撤离巴塞罗那，巴塞罗那被宣布为不设防城市，市区除零星交火外没有发生大规模战斗。国民军进城后，大批共和派人士和难民涌向法国边境，法国随后在边境设立收容所。巴塞罗那的陷落使共和国失去了最重要的工业和人口中心，加泰罗尼亚全境很快被国民军控制，西班牙内战的结局基本确定。2月底，英国和法国承认佛朗哥政府；4月1日，共和国军队最后一批部队投降，内战结束。内战结束后，大批共和派人士流亡法国和美洲。",
+      "also": {
+        "label": "同月另记",
+        "text": "1月24日，智利奇廉发生强烈地震，据估计约3万人死亡，是该国历史上死亡人数最多的地震。"
+      },
+      "image": {
+        "src": "images/1939/01.jpg",
+        "alt": "1939年1月，佛朗哥军队逼近巴塞罗那之际，卡洛斯派士兵在城西山地阵地的历史照片",
+        "credit": "Dolores Manzanilla Ybarra (1882-1951)",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcelona_from_Tibidabo.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1939-02",
+      "year": 1939,
+      "month": 2,
+      "title": "教皇庇护十一世逝世",
+      "quote": "老教皇带着忧虑离世，战争已到门前。",
+      "commenter": "唐未",
+      "commenterRole": "文化与时事评论员",
+      "quoteSource": "original",
+      "summary": "1939年2月10日，罗马教皇庇护十一世在梵蒂冈逝世，享年81岁。他原名阿希尔·拉蒂，1922年当选教皇，在位17年，1929年与意大利政府签订《拉特兰条约》，促成梵蒂冈城国的建立。他在位期间颁布多篇通谕，讨论工业社会中的劳资关系和社会正义问题。1930年代，他对纳粹德国的种族政策和极权主张多次表达不满；1937年3月，他发表通谕，批评纳粹当局对教会的压制和把种族、国家置于信仰之上的做法，该通谕在德国各天主教堂宣读。3月1日，枢机团开始秘密选举新教皇；3月2日，梵蒂冈国务卿欧金尼奥·帕切利当选，取名庇护十二世，当天恰逢他63岁生日。庇护十一世去世时，欧洲正处在战争边缘，各国都在关注新教皇将如何面对即将到来的大战；庇护十二世此后在战争中多次呼吁和平，其战时立场至今仍受历史学者讨论。",
+      "also": {
+        "label": "同月另记",
+        "text": "2月27日，英国和法国宣布承认佛朗哥领导的西班牙政府，共和国方面在外交上更加孤立。"
+      },
+      "image": {
+        "src": "images/1939/02.jpg",
+        "alt": "教皇庇护十一世的资料照片",
+        "credit": "Nicola Perscheid",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pius_XI,_by_Nicola_Perscheid,_circa_1922_(retouched).jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1939-03",
+      "year": 1939,
+      "month": 3,
+      "title": "德国占领捷克斯洛伐克",
+      "quote": "慕尼黑的墨迹未干，德军已开进布拉格。",
+      "commenter": "江砚",
+      "commenterRole": "历史写作者",
+      "quoteSource": "original",
+      "summary": "1939年3月14日，斯洛伐克地方议会宣布独立，由约瑟夫·蒂索出任总理；同一天，捷克斯洛伐克总统埃米尔·哈查应希特勒之召抵达柏林，在德方压力下签署文件，请求德国“保护”。3月15日凌晨，德国军队越过边界，进入波希米亚和摩拉维亚，未遇有组织抵抗；3月16日，希特勒宣布成立“波希米亚和摩拉维亚保护国”，由德国直接管辖。匈牙利军队同时占领喀尔巴阡鲁塞尼亚。此前，慕尼黑协定使捷克斯洛伐克失去了苏台德地区和大部分边境防御工事，国家处境孤立；新任总统哈查于1938年11月上台，试图在德国压力下维持国家独立，斯洛伐克和喀尔巴阡鲁塞尼亚的分离倾向则在德国的支持下不断加剧。至此，慕尼黑协定后残存的捷克斯洛伐克被彻底肢解，德国获得了斯柯达兵工厂等重要的军事工业资源，兵力与装备得到补充。英国和法国未进行军事干预。",
+      "also": {
+        "label": "同月另记",
+        "text": "3月31日，英国首相张伯伦在下院宣布，一旦波兰独立受到威胁，英国将全力援助。"
+      },
+      "image": {
+        "src": "images/1939/03.jpg",
+        "alt": "捷克斯洛伐克总统埃米尔·哈查的资料照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emil_H%C3%A1cha_5.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1939-04",
+      "year": 1939,
+      "month": 4,
+      "title": "意大利入侵阿尔巴尼亚",
+      "quote": "巴尔干的小国，成了大国棋盘上的又一格。",
+      "commenter": "沈知远",
+      "commenterRole": "中东与安全事务观察者",
+      "quoteSource": "original",
+      "summary": "1939年4月7日，意大利军队在阿尔巴尼亚的港口城市发起登陆，入侵阿尔巴尼亚。此前，墨索里尼政府向阿尔巴尼亚国王索古一世发出最后通牒，要求其接受意大利对阿尔巴尼亚的占领，索古拒绝。4月7日清晨，意军先后在都拉斯、发罗拉等地登陆，阿尔巴尼亚军队抵抗有限；国王索古一世出逃，经希腊流亡。4月8日，意军进入首都地拉那。4月12日，阿尔巴尼亚议会通过决议，宣布与意大利合并；4月16日，意大利国王维托里奥·埃马努埃莱三世接受阿尔巴尼亚王冠。阿尔巴尼亚成为意大利的保护国，其军队、外交和经济被置于意大利控制之下。这次入侵是轴心国在二战全面爆发前扩张的又一步，也加剧了巴尔干地区的紧张局势；阿尔巴尼亚的港口和资源由此落入意大利之手，意大利在亚得里亚海的地位得到加强。",
+      "also": {
+        "label": "同月另记",
+        "text": "4月9日，美国歌唱家玛丽安·安德森在林肯纪念堂前为约7.5万名观众演唱；此前她因种族原因被禁止在宪法大厅演出。"
+      },
+      "image": {
+        "src": "images/1939/04.jpg",
+        "alt": "1939年4月意大利军队入侵阿尔巴尼亚的历史照片",
+        "credit": "Kingdom of Italy",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Italian_army_2_(cropped).PNG",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1939-05",
+      "year": 1939,
+      "month": 5,
+      "title": "德意签订钢铁条约",
+      "quote": "纸上的钢铁同盟，各怀各的算盘。",
+      "commenter": "程野",
+      "commenterRole": "军事观察者",
+      "quoteSource": "original",
+      "summary": "1939年5月22日，德国与意大利在柏林签署《友好同盟条约》，通称《钢铁条约》，由两国外长里宾特洛甫和齐亚诺签字。条约规定，若缔约国一方卷入战争，另一方应立即以全部军事力量予以援助，并不得单独媾和；两国还承诺在战时协调经济和军事行动。条约最初设想为德、意、日三国军事同盟，因日本希望条约主要针对苏联，而德意希望针对英法，日本最终未签字。意大利在1935年入侵埃塞俄比亚、1936年介入西班牙内战后，与德国的关系日益密切，1936年10月两国形成“柏林—罗马轴心”。意大利方面在军事和经济上并未做好与英法长期作战的准备。在签约之前，希特勒已于4月下令军方制定进攻波兰的“白色方案”；条约签订后，德意军事同盟正式形成，法西斯轴心国在欧洲的扩张进一步加速，同年9月1日德国入侵波兰，第二次世界大战全面爆发。",
+      "also": {
+        "label": "同月另记",
+        "text": "5月17日，英国政府发表白皮书，规定此后五年犹太人移入巴勒斯坦的数额，并限制犹太人购买土地。"
+      },
+      "image": {
+        "src": "images/1939/05.jpg",
+        "alt": "1939年5月22日，里宾特洛甫与齐亚诺在柏林签署《钢铁条约》的历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patto-acciaio.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1939-06",
+      "year": 1939,
+      "month": 6,
+      "title": "圣路易斯号事件",
+      "quote": "一船难民无处靠岸，文明的体面也搁浅了。",
+      "commenter": "林素心",
+      "commenterRole": "社会观察者",
+      "quoteSource": "original",
+      "summary": "1939年6月4日，载着937名乘客的德国客轮“圣路易斯”号在佛罗里达外海被美国拒绝靠岸，船上绝大多数是逃离纳粹迫害的犹太难民。该船于5月13日从汉堡启航，前往古巴哈瓦那；此前古巴政府修改移民规定，提高了入境担保要求，使许多持有签证的乘客无法登岸。5月27日抵达哈瓦那后，古巴只准许极少数乘客下船；船长古斯塔夫·施罗德随后驶向美国，又遭拒绝，加拿大同样不肯接收。当时美国实行移民配额制度，罗斯福政府没有为这批乘客作出特别安排。6月，该船被迫返回欧洲，乘客先后在荷兰、比利时、法国和英国下船。据估计，其中约四分之一后来在纳粹占领区死于大屠杀。这一事件暴露出各国在难民问题上的冷漠，后来被称为“被诅咒的航行”，也成为研究二战难民政策时经常被引用的案例，战后有多部著作和影视作品以此为题材。",
+      "also": {
+        "label": "同月另记",
+        "text": "6月14日，日军封锁天津英租界，天津事件爆发，英日关系趋于紧张，双方随后在东京举行谈判。"
+      },
+      "image": {
+        "src": "images/1939/06.jpg",
+        "alt": "“圣路易斯”号船长古斯塔夫·施罗德的资料照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gustav_Schr%C3%B6der_107-01.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1939-07",
+      "year": 1939,
+      "month": 7,
+      "title": "泛美开通跨大西洋客运",
+      "quote": "跨洋航线开通，世界又近了一步。",
+      "commenter": "梁知行",
+      "commenterRole": "经济与科技评论员",
+      "quoteSource": "original",
+      "summary": "1939年7月8日，美国泛美航空公司的波音314型水上飞机“扬基快船”号从纽约长岛华盛顿港起飞，前往英国，正式开通跨大西洋载客航线，途中在纽芬兰和爱尔兰的水上机场停靠。此前，该机已于6月完成首次跨大西洋飞行；波音314于1938年完成首飞，泛美航空率先将其用于跨洋航线。波音314是当时最大的远程水上飞机之一，航程足以跨越大西洋，客舱设有包间、休息室和餐厅，座椅可改装为36个卧铺。当时纽约至英国南安普敦的往返票价为675美元，乘客多为富商和名流。这条航线与泛美航空的跨太平洋航线相呼应，使美国与欧洲之间的旅行时间大为缩短，但票价昂贵，普通旅客难以负担。在喷气式客机问世之前，这类远程水上飞机是跨洋航空旅行的重要工具；随着同年9月欧洲战事爆发，跨大西洋商业客运很快受到战争影响，航班更多用于运送军政人员和优先物资。",
+      "also": {
+        "label": "同月另记",
+        "text": "7月23日，印度民族运动领袖甘地致信希特勒，称其为“朋友”，呼吁避免战争；这封信后来被广泛引用。"
+      },
+      "image": {
+        "src": "images/1939/07.jpg",
+        "alt": "泛美航空波音314型水上飞机“扬基快船”号的历史照片",
+        "credit": "Boeing Aircraft",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_314_Clipper-cropped.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1939-08",
+      "year": 1939,
+      "month": 8,
+      "title": "苏德互不侵犯条约",
+      "quote": "两个宿敌握手，波兰已被摆上桌面。",
+      "commenter": "陈屿",
+      "commenterRole": "国际关系观察者",
+      "quoteSource": "original",
+      "summary": "1939年8月23日深夜，苏联与德国在莫斯科签署《苏德互不侵犯条约》，苏方由外交人民委员莫洛托夫签字，德方由外长里宾特洛甫签字，斯大林在场。条约规定，双方互不侵犯，一方遭到第三国进攻时另一方保持中立；双方还就划分东欧势力范围达成秘密议定书：芬兰、爱沙尼亚、拉脱维亚、波兰东部和比萨拉比亚划入苏联势力范围，波兰西部和立陶宛划归德国。条约的签订震惊了世界。此前，英法与苏联进行了数月谈判，因互不信任以及波兰拒绝苏联军队过境等问题而未能达成协议，德国则急于避免两线作战。8月24日，条约文本公布，英国召回议会，加快战争准备。9月1日，德国入侵波兰；9月17日，苏联出兵波兰东部。苏德条约使德国得以放手发动战争，也改变了欧洲大国之间的力量组合，其秘密议定书直到战后才被披露。",
+      "also": {
+        "label": "同月另记",
+        "text": "8月27日，德国亨克尔He 178喷气式飞机完成首次试飞，这是世界上第一架试飞成功的涡轮喷气式飞机。"
+      },
+      "image": {
+        "src": "images/1939/08.jpg",
+        "alt": "1939年8月，斯大林与德国外长里宾特洛甫在莫斯科克里姆林宫的历史照片",
+        "credit": "Template:Helmut Laux",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1939-09",
+      "year": 1939,
+      "month": 9,
+      "title": "德国入侵波兰",
+      "quote": "战火从波兰燃起，普通人的日子被改写。",
+      "commenter": "苏禾",
+      "commenterRole": "教育与社会观察者",
+      "quoteSource": "original",
+      "summary": "1939年9月1日凌晨，德国军队从北、西、南三个方向越过边界入侵波兰。当天清晨，德国战列舰“石勒苏益格-荷尔斯泰因”号向但泽港内的波兰军火库所在地西盘半岛开火，通常被视为第二次世界大战欧洲战场的开端。德军集中大量坦克和飞机，以“闪电战”迅速突破波军防线；波兰军队奋力抵抗，但装备和部署均处劣势。9月3日，英国和法国对德宣战，但未能在西线发动大规模进攻。9月17日，苏联军队从东面进入波兰；9月28日，苏德签署边界友好条约，划定在波兰的分界线，同日华沙守军投降；10月6日，波兰战役基本结束，波兰领土被德国和苏联瓜分。波兰政府和部分军队撤往罗马尼亚，随后在法国组成流亡政府，继续对德作战。这场战争通常被视为第二次世界大战全面爆发的标志，英法对德宣战也标志着欧洲主要大国全面卷入冲突。",
+      "also": {
+        "label": "同月另记",
+        "text": "9月16日，历时数月的诺门罕战役以停火告终，苏蒙军队获胜，日本关东军损失惨重。"
+      },
+      "image": {
+        "src": "images/1939/09.jpg",
+        "alt": "1939年9月德国入侵波兰的历史照片",
+        "credit": "Contando Estrelas",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Desfile_conjunto_nazi-sovi%C3%A9tico_en_Brest-Livosk,_Polonia,_22_de_septiembre_de_1939._Nazi-Soviet_parade_Brest-Livosk_Poland_1939-09-22.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1939-10",
+      "year": 1939,
+      "month": 10,
+      "title": "皇家橡树号被击沉",
+      "quote": "一艘战列舰沉没，锚地不再安全。",
+      "commenter": "江砚",
+      "commenterRole": "历史写作者",
+      "quoteSource": "original",
+      "summary": "1939年10月14日凌晨，德国海军潜艇U-47在艇长京特·普里恩指挥下，潜入英国本土舰队主力锚地斯卡帕湾，向停泊在那里的英国战列舰“皇家橡树”号发射鱼雷。该舰中弹后迅速倾覆沉没，舰上1234名官兵中有833人死亡。U-47随后安全撤离返航，艇长普里恩一时成为德国宣传中的英雄人物。“皇家橡树”号是一艘一战时期建造的战列舰，1916年服役，参加过日德兰海战，到二战爆发时已不适合一线作战，但仍被视为英国海军的象征之一。斯卡帕湾水道曲折、防御严密，被英国视为安全锚地；“皇家橡树”号的沉没震动了英国朝野，暴露出锚地防潜的漏洞。此后，英国加强了斯卡帕湾的防御，本土舰队的部分舰艇转移到其他港口。这次袭击是二战初期德国潜艇取得的重大战果之一，德国媒体称普里恩为“斯卡帕湾的公牛”。",
+      "also": {
+        "label": "同月另记",
+        "text": "10月，第一次长沙会战结束，日军退回新墙河以北，双方恢复战前态势，日军的进攻被击退。"
+      },
+      "image": {
+        "src": "images/1939/10.jpg",
+        "alt": "英国战列舰“皇家橡树”号的历史照片",
+        "credit": "Royal Navy photographer",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:HMS_Royal_Oak_(08).jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1939-11",
+      "year": 1939,
+      "month": 11,
+      "title": "苏芬战争爆发",
+      "quote": "一场严寒里的战争，让大国付出了代价。",
+      "commenter": "宋知微",
+      "commenterRole": "环境与气候记者",
+      "quoteSource": "original",
+      "summary": "1939年11月30日，苏联军队越过边界，对芬兰发动全面进攻，苏芬战争（又称“冬季战争”）爆发。此前，苏联以保障列宁格勒安全为由，要求芬兰割让卡累利阿地峡部分领土并租借汉科半岛，芬兰拒绝；11月26日，苏联方面称边境村庄迈尼拉遭到芬兰炮击，以此为由废除《苏芬互不侵犯条约》。战争开始后，苏军在卡累利阿地峡和拉普兰方向同时推进，但在曼纳海姆防线前受阻；芬兰军队依托森林、湖泊和严寒顽强抵抗，给苏军造成重大损失。12月1日，苏联在占领的边境城镇捷里约基扶植了以奥托·库西宁为首的“芬兰民主共和国”政府，但未获国际承认。12月14日，国际联盟应芬兰请求，将苏联开除出国联。战争持续三个多月，1940年3月，芬兰被迫签订《莫斯科和平协定》，割让卡累利阿地峡等地。苏芬战争暴露了苏军指挥和装备上的诸多问题，也使希特勒对苏联红军的实力作出了偏低的估计。",
+      "also": {
+        "label": "同月另记",
+        "text": "11月15日，日军在广西钦州湾登陆，桂南会战爆发；11月24日，日军占领南宁，桂越国际交通线受到威胁。"
+      },
+      "image": {
+        "src": "images/1939/11.jpg",
+        "alt": "1939年苏芬战争中，芬兰士兵在雪地阵地的历史照片",
+        "credit": "佚名.",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1939-12",
+      "year": 1939,
+      "month": 12,
+      "title": "昆仑关战役",
+      "quote": "昆仑关几度易手，中国军人寸土必争。",
+      "commenter": "程野",
+      "commenterRole": "军事观察者",
+      "quoteSource": "original",
+      "summary": "1939年11月，日军在广西钦州湾登陆，11月24日占领南宁，12月4日进占南宁东北的昆仑关，企图切断中国经越南方向的国际运输线。中国军队决定反攻，由杜聿明指挥的第五军担任主攻，该军是中国第一支机械化部队。12月18日凌晨，第五军向昆仑关发起攻击，与日军第5师团第21旅团在山地间展开反复争夺；日军多次增援，均被击退，旅团长中村正雄少将在战斗中被击毙。12月下旬，日军曾从南宁派出援军，均被中国军队阻截。至12月底，中国军队收复昆仑关，日军残部南撤。据中方记载，此役第五军伤亡1.4万余人，日军第21旅团损失惨重。昆仑关战役是桂南会战中最激烈的战斗，也是抗日战争进入相持阶段后中国军队取得的一次重要胜利，此后双方在南宁外围继续对峙，直至1940年日军撤出广西。",
+      "also": {
+        "label": "同月另记",
+        "text": "12月13日，英国巡洋舰编队在拉普拉塔河口海战中重创德国袖珍战列舰“施佩伯爵海军上将”号，该舰于17日在蒙得维的亚港外自沉。"
+      },
+      "image": {
+        "src": "images/1939/12.jpg",
+        "alt": "桂南会战期间，李济深、陈诚、张发奎等中国军队指挥官的历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Li_Jishen,_Chen_Cheng,_Zhang_Fakui,_and_other_ROC_commanders_at_the_Battle_of_South_Guangxi.jpg",
+        "posterFocus": "50% 50%"
+      }
+    }
+  ]
+}

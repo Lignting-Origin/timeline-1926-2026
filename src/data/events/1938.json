@@ -1,0 +1,320 @@
+{
+  "year": 1938,
+  "volume": "百年卷",
+  "edition": "1938 年卷",
+  "intro": "绥靖与抵抗，同一年里的抉择。",
+  "events": [
+    {
+      "id": "1938-01",
+      "year": 1938,
+      "month": 1,
+      "title": "尼亚加拉蜜月桥坍塌",
+      "quote": "冰塞能压垮钢桥，自然从不提前打招呼。",
+      "commenter": "宋知微",
+      "commenterRole": "环境与气候记者",
+      "quoteSource": "original",
+      "summary": "1938年1月26日，尼亚加拉河上游漂来的巨大冰凌堵塞河道，水位超过1909年的纪录。连接加拿大安大略省尼亚加拉瀑布城与美国纽约州尼亚加拉瀑布城的蜜月桥（上钢拱桥）当天上午被迫封闭。1月27日，桥体在冰塞冲击下坍塌，坠入河中，两岸围观者目睹桥体向瀑布方向倾斜，随后垮落。这座桥由彭科伊德桥梁公司承建，1897年至1898年建成，完工时是世界上跨度最大的钢拱桥，桥上铺有电车轨道，供车辆和行人通行。1899年，一场大冰桥曾威胁大桥，此后桥墩周围加筑了一道高约7米的石墙，但这一次未能挡住冰凌的挤压。大桥垮塌的画面被摄影师记录下来，成为当年报刊和新闻纪录片报道的题材。尼亚加拉河冬季常因流冰形成冰桥，堵塞河道、抬高水位，对桥梁和沿岸设施构成威胁。大桥坍塌后，两岸交通改由渡轮承担，附近的彩虹桥于1941年建成通车。",
+      "also": {
+        "label": "同月另记",
+        "text": "1月16日，美国单簧管演奏家本尼·古德曼率乐团在纽约卡内基音乐厅举行爵士音乐会，演出录音后来成为爵士乐经典。"
+      },
+      "image": {
+        "src": "images/1938/01.jpg",
+        "alt": "1938年1月，尼亚加拉河上的蜜月桥在冰凌冲击下坍塌（历史照片）",
+        "credit": "WikiPedant",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honeymoon_Bridge_Collapse_Niagara_Falls_Jan_1938.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-02",
+      "year": 1938,
+      "month": 2,
+      "title": "希特勒改组德军高层",
+      "quote": "将领去职之后，军队成了一个人的工具。",
+      "commenter": "程野",
+      "commenterRole": "军事观察者",
+      "quoteSource": "original",
+      "summary": "1938年2月4日，德国总理希特勒宣布改组军事领导层：撤销战争部，成立直接听命于他的国防军最高统帅部（OKW），由威廉·凯特尔任部长；希特勒不再任命新的战争部长，而是亲自掌握武装力量的最高指挥权。同日，陆军总司令维尔纳·冯·弗里奇被迫辞职，由瓦尔特·冯·布劳希奇接任；外交部长康斯坦丁·冯·纽赖特去职，由约阿希姆·冯·里宾特洛甫继任。此前，希特勒已对布隆贝格、弗里奇等将领在扩军备战上的谨慎态度不满。战争部长维尔纳·冯·布隆贝格因与一名有前科的女子结婚而于1月辞职；弗里奇则因被捏造的同性恋指控而离职，后来虽经平反，只得到荣誉职务。这一系列变动通常被称为“布隆贝格-弗里奇事件”。希特勒由此把军队置于个人控制之下，为同年吞并奥地利、逼迫捷克斯洛伐克割地扫清了军方障碍。",
+      "also": {
+        "label": "同月另记",
+        "text": "2月12日，奥地利总理库尔特·冯·舒施尼格在贝希特斯加登会见希特勒，被迫接受德方提出的一系列要求。"
+      },
+      "image": {
+        "src": "images/1938/02.jpg",
+        "alt": "布隆贝格、弗里奇等德国将领的历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-01817A,_v._Rundstedt,_v._Fritsch,_v._Blomberg.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-03",
+      "year": 1938,
+      "month": 3,
+      "title": "德国吞并奥地利",
+      "quote": "不费一枪一弹，一个主权国家被吞并。",
+      "commenter": "周牧之",
+      "commenterRole": "国际时事评论员",
+      "quoteSource": "original",
+      "summary": "1938年3月，德国吞并奥地利。3月上旬，奥地利总理库尔特·冯·舒施尼格宣布将就奥地利独立问题举行公民投票；希特勒随即向奥地利施压，要求取消投票。3月11日，在德国军事压力下，舒施尼格宣布辞职，纳粹党人阿图尔·赛斯-英夸特出任总理，并以总理身份邀请德军入境。3月12日，德国军队越过边界进入奥地利，未遇抵抗；3月13日，奥地利被宣布并入德意志帝国，希特勒随后在维也纳英雄广场向人群发表演说。4月10日，德奥当局就合并举行公民投票，官方公布的赞成票占99.73%。英国和法国向德国提出抗议，但未采取实际行动。奥地利共和国至此消失，德国由此获得了人口、工业与战略位置，中欧的力量对比随之改变；合并后，奥地利军队被并入德国国防军，奥地利经济也被纳入德国的战时体系，当地犹太人随后遭到大规模迫害，许多人被迫流亡。",
+      "also": {
+        "label": "同月另记",
+        "text": "3月，沙特阿拉伯达曼7号井出油，这是该国首次发现具有商业价值的石油，此后石油逐渐成为其经济支柱。"
+      },
+      "image": {
+        "src": "images/1938/03.jpg",
+        "alt": "1938年3月，希特勒在维也纳英雄广场受到人群欢迎的历史照片",
+        "credit": "Heinrich Hoffmann",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anschluss_Heldenplatz1.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1938-04",
+      "year": 1938,
+      "month": 4,
+      "title": "台儿庄大捷",
+      "quote": "台儿庄的捷报，写在断壁残垣之间。",
+      "commenter": "江砚",
+      "commenterRole": "历史写作者",
+      "quoteSource": "original",
+      "summary": "1938年3月下旬至4月上旬，中国军队在山东台儿庄地区与日军展开激战。台儿庄位于大运河东岸、徐州东北，是徐州会战的前沿要地。3月中旬，日军第10师团攻占滕县，随后以濑谷支队向台儿庄方向推进；第5师团一部则从临沂方向策应。濑谷支队一度攻入台儿庄城内；中国守军依托街巷房屋逐屋抵抗，与日军展开近距离巷战，双方反复争夺，伤亡均重。第五战区司令长官李宗仁调集兵力，以孙连仲第2集团军等部坚守台儿庄，并令汤恩伯第20军团等部从外围迂回，对突入的日军形成包围。4月上旬，日军被迫撤退，中国军队收复台儿庄。台儿庄战役是全面抗战爆发后中国军队取得的一次重大胜利，全国军民士气为之一振，日军“不可战胜”的形象也受到打击；日军随后调集兵力，于5月攻占徐州。台儿庄的捷报经报纸和广播传遍全国，后方各地民众举行庆祝活动。",
+      "also": {
+        "label": "同月另记",
+        "text": "4月18日，超人在《动作漫画》第1期首次登场，这一角色此后成为美国流行文化的标志之一。"
+      },
+      "image": {
+        "src": "images/1938/04.jpg",
+        "alt": "1938年台儿庄战役中，中国军队在街巷房屋间与日军作战的历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taierzhuang.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-05",
+      "year": 1938,
+      "month": 5,
+      "title": "捷克斯洛伐克五月危机",
+      "quote": "一场误传的调兵，试出了欧洲的软肋。",
+      "commenter": "陈屿",
+      "commenterRole": "国际关系观察者",
+      "quoteSource": "original",
+      "summary": "1938年5月19日至23日，欧洲经历了一场短暂而紧张的危机。5月19日前后，捷克斯洛伐克情报部门和部分外国媒体传出德军在捷克边境集结的消息，布拉格方面于5月20日召开紧急会议，下令部分动员，军队进入边境阵地；英国、法国也密切关注局势，并分别与柏林和布拉格保持沟通。5月23日前后，情报显示德国并没有相应的军事调动，危机随之缓和，这些报告后来被认为并不准确。5月25日，苏联驻美国大使特罗扬诺夫斯基表示，莫斯科已准备好保卫捷克斯洛伐克。希特勒对捷克斯洛伐克在压力下动员军队十分恼怒，认为德国在政治上丢了面子。5月28日，他召集军方高层会议，宣布决意以武力摧毁捷克斯洛伐克；5月30日，他签发“绿色方案”，定于10月1日前对捷克斯洛伐克采取军事行动。这场危机通常被视为苏台德危机升级、走向慕尼黑的重要一步。",
+      "also": {
+        "label": "同月另记",
+        "text": "5月19日，日军占领徐州，津浦、陇海两条铁路的交会点落入日军之手，中国军队主力向西南撤退。"
+      },
+      "image": {
+        "src": "images/1938/05.jpg",
+        "alt": "捷克斯洛伐克总统爱德华·贝奈斯的历史资料照片",
+        "credit": "佚名. Transfer; United States. Office of War Information. Overseas Picture Divi…",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edvard_Bene%C5%A1.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1938-06",
+      "year": 1938,
+      "month": 6,
+      "title": "花园口决堤",
+      "quote": "以水代兵，最重的代价落在百姓身上。",
+      "commenter": "林素心",
+      "commenterRole": "社会观察者",
+      "quoteSource": "original",
+      "summary": "1938年5月徐州失陷后，日军沿陇海铁路西进，直逼郑州。为阻止日军西进，国民政府决定在河南郑县（今郑州）附近掘开黄河大堤，以水代兵；6月1日，蒋介石在军事会议上批准了这一方案。守军先在赵口试掘未成，随后在花园口破堤，黄河水向东南漫流，汇入贾鲁河、颍河，注入淮河。6月13日，第一波洪水抵达中牟县，此后河南、安徽、江苏三省大片土地被淹。据估计，直接溺亡者约3万至9万人，加上此后死于饥荒、疫病者，死亡总数约40万至50万人；中国方面也有统计把此后数年间因疫病、饥荒死亡者计入，总数接近89万。洪水淹没大片农田，据记载，此后数年间约有500万人生活在受淹土地上，这片区域后来被称为“黄泛区”。日军沿陇海铁路西进的势头被阻；黄河由此改道南流，直到1947年堤防修复，才重回北岸故道。",
+      "also": {
+        "label": "同月另记",
+        "text": "6月19日，意大利队在巴黎以4比2击败匈牙利队，夺得第三届世界杯足球赛冠军。"
+      },
+      "image": {
+        "src": "images/1938/06.jpg",
+        "alt": "1938年花园口决堤后黄河泛滥区的历史照片",
+        "credit": "Sweeper tamonten",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japanese_Forces_Rescue_Operation.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-07",
+      "year": 1938,
+      "month": 7,
+      "title": "埃维昂难民会议",
+      "quote": "三十二国商议难民，却少有人愿多开一扇门。",
+      "commenter": "季安",
+      "commenterRole": "社会学者",
+      "quoteSource": "original",
+      "summary": "1938年7月6日至15日，由美国总统罗斯福倡议召开的难民问题国际会议在法国埃维昂莱班举行，来自32个国家的代表出席，另有24个志愿组织的观察员列席，讨论如何安置因纳粹迫害而逃离德国和奥地利的犹太人。会议召开前，德国已于3月吞并奥地利，犹太难民问题更加紧迫。会议期间，各国代表大多表示同情，却普遍以本国经济困难、失业严重和移民政策受限为由，不愿增加接收难民；澳大利亚等国代表强调本国无力吸纳更多移民，美国也表示不会改变现行移民配额；多米尼加共和国表示愿意接收较大数量的难民，是少数作出具体承诺的国家。会议决定在伦敦设立“政府间难民委员会”，继续与德国方面交涉移民问题，但实际成果有限。这次会议通常被视为国际社会对犹太难民关上大门的一个缩影；次年“圣路易斯”号事件中，同样的困境再次出现。",
+      "also": {
+        "label": "同月另记",
+        "text": "7月14日，美国飞行员霍华德·休斯驾机完成历时约91小时的环球飞行，返回纽约。"
+      },
+      "image": {
+        "src": "images/1938/07.jpg",
+        "alt": "1938年埃维昂难民会议上，美方代表迈伦·泰勒发言的历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Myron_Taylor_addresses_the_%C3%89vian_Conference.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-08",
+      "year": 1938,
+      "month": 8,
+      "title": "张鼓峰事件",
+      "quote": "边境上的试探，往往是为更大的冒险探路。",
+      "commenter": "沈知远",
+      "commenterRole": "中东与安全事务观察者",
+      "quoteSource": "original",
+      "summary": "1938年7月29日至8月11日，苏联与日本在靠近图们江下游、朝鲜与中国东北交界地带的张鼓峰（俄称哈桑湖地区）一带发生军事冲突。日方以边界划定不明为由，派兵占领张鼓峰、沙草峰一带高地；苏联远东方面军调集兵力，在重炮、坦克和飞机的支援下于8月初发起反攻。8月6日，苏军转入进攻，经过数日激战夺回两处高地；日军在战斗中损失较重，于8月11日与苏方达成停战协定，随后撤出所占高地，苏联由此保住了对两处高地的控制。此后，双方在边境地区长期保持重兵戒备。这场冲突前后持续约两周，是1930年代苏日之间规模较大的直接交战，也是日本在侵华战争期间对苏联远东地区的一次试探。它使日本军部对苏联的军事实力有了新的估计，但双方在东北亚的对峙并未结束，次年5月起又在诺门罕一带爆发持续数月的更大规模冲突。",
+      "also": {
+        "label": "同月另记",
+        "text": "8月18日，德国陆军总参谋长路德维希·贝克因反对希特勒对捷克斯洛伐克开战而辞职。"
+      },
+      "image": {
+        "src": "images/1938/08.jpg",
+        "alt": "1938年张鼓峰（哈桑湖）冲突中苏军士兵庆祝胜利的历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soviet_soldiers_celebrate_after_the_Battle_of_Lake_Khasan.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-09",
+      "year": 1938,
+      "month": 9,
+      "title": "慕尼黑协定",
+      "quote": "用别人的国土换和平，换不来真正的和平。",
+      "commenter": "唐未",
+      "commenterRole": "文化与时事评论员",
+      "quoteSource": "original",
+      "summary": "1938年9月29日至30日凌晨，英国首相张伯伦、法国总理达拉第、德国元首希特勒和意大利首相墨索里尼在慕尼黑举行会议，签署《慕尼黑协定》。协定规定，捷克斯洛伐克须在10月1日至10日间将苏台德地区割让给德国；捷克斯洛伐克政府未被邀请参加谈判，代表只能在会场外等待结果，最终被迫接受协定。此前，希特勒以战争相威胁；9月15日，张伯伦飞赴贝希特斯加登与希特勒会谈，9月21日，捷政府被迫接受英法方案；9月22日，张伯伦又在戈德斯贝格与希特勒会谈，希特勒进一步提高要求。9月30日，张伯伦回到伦敦，宣称带回了“我们时代的和平”。10月起，德军进驻苏台德地区，波兰和匈牙利也相继索取捷克斯洛伐克的领土。慕尼黑会议使纳粹德国的扩张野心进一步膨胀，被后世视为绥靖政策的典型；1939年3月，德国出兵占领捷克斯洛伐克其余地区，协定被彻底撕毁。",
+      "also": {
+        "label": "同月另记",
+        "text": "9月21日，一场强飓风袭击美国新英格兰地区，造成600余人死亡，沿海城镇损失惨重。"
+      },
+      "image": {
+        "src": "images/1938/09.jpg",
+        "alt": "1938年9月，张伯伦、达拉第、希特勒和墨索里尼在慕尼黑会晤的历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-10",
+      "year": 1938,
+      "month": 10,
+      "title": "广州武汉相继失守",
+      "quote": "城市失守之后，普通人的迁徙也是一场抗战。",
+      "commenter": "苏禾",
+      "commenterRole": "教育与社会观察者",
+      "quoteSource": "original",
+      "summary": "1938年10月，日军在华南和华中同时发动攻势。10月12日，日军第21军在大亚湾登陆，沿惠州、增城一线向广州推进，10月21日占领广州，中国经香港、广州输入物资的重要通道被切断。此前6月，日军已沿长江两岸西进，集结重兵进攻武汉；中国军队以第五、第九战区约百万人在外围层层阻击，会战历时四个多月，中国空军和苏联志愿航空队也参加了武汉上空的作战。武汉失守前，国民政府军事委员会决定放弃武汉，守军向预定阵地转移。10月25日，武汉失守。武汉会战是抗日战争中规模最大、历时最长的一次会战；日军虽然占领武汉，但付出了开战以来最重的损失，兵力日益分散，此后无力再发动大规模战略进攻，抗日战争逐渐进入战略相持阶段。广州、武汉失守后，国民政府以重庆为战时首都继续抗战，中国的对外通道转向西南陆路。",
+      "also": {
+        "label": "同月另记",
+        "text": "10月30日，美国哥伦比亚广播公司播出广播剧《世界大战》，部分听众信以为真，引发恐慌。"
+      },
+      "image": {
+        "src": "images/1938/10.jpg",
+        "alt": "1938年10月汉口沦陷后的街头（历史照片）",
+        "credit": "写真週報",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hankou_city_has_fallen_No.1_1938.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1938-11",
+      "year": 1938,
+      "month": 11,
+      "title": "水晶之夜",
+      "quote": "一夜砸碎的玻璃，映出一个时代的寒意。",
+      "commenter": "季安",
+      "commenterRole": "社会学者",
+      "quoteSource": "original",
+      "summary": "1938年11月9日至10日，纳粹德国各地发生针对犹太人的大规模暴力事件。11月7日，德国驻巴黎使馆三等秘书恩斯特·冯·拉特被17岁的波兰裔犹太青年赫舍尔·格林斯潘枪击，9日伤重身亡；纳粹当局以此为借口，冲锋队、党卫队等组织在各地打砸抢烧，警方未加制止。事件发生前，纳粹当局已接连出台措施，限制犹太人经商和从业，10月还将在德国的波兰裔犹太人驱逐出境。据记载，全德约7500家犹太商铺被毁，267座犹太会堂被焚，至少91名犹太人死亡，约2.5万名犹太男子被押往集中营。街道上铺满碎玻璃，事件因此得名“水晶之夜”。事后，纳粹当局还强迫犹太社区缴纳10亿帝国马克的“赎罪金”，并进一步剥夺犹太人的经济权利。这一事件标志着纳粹对犹太人的迫害从法律歧视转向公开暴力，大批犹太人此后设法逃离德国。",
+      "also": {
+        "label": "同月另记",
+        "text": "11月16日，瑞士化学家阿尔伯特·霍夫曼在巴塞尔首次合成麦角酸二乙酰胺（LSD）。"
+      },
+      "image": {
+        "src": "images/1938/11.jpg",
+        "alt": "1938年水晶之夜后，柏林法萨嫩街犹太会堂被毁的内部历史照片",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Jews_protest_against_immigration_restrictions_to_Palestine_after_Kristallnacht.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1938-12",
+      "year": 1938,
+      "month": 12,
+      "title": "核裂变被发现",
+      "quote": "一个原子核裂开，人类握住了双刃剑。",
+      "commenter": "顾青禾",
+      "commenterRole": "科学记者",
+      "quoteSource": "original",
+      "summary": "1938年12月，柏林威廉皇帝化学研究所的化学家奥托·哈恩与弗里茨·施特拉斯曼用慢中子轰击铀，在反应产物中发现了钡等元素，而按当时的理论，铀原子核不应分裂成这么轻的元素。哈恩对结果感到困惑，把实验情况写信告诉了已流亡瑞典的物理学家莉泽·迈特纳。迈特纳与侄子奥托·弗里施经过计算和讨论，提出铀原子核在吸收中子后分裂成两个较轻的原子核，并释放出巨大能量；弗里施借用生物学中细胞分裂的说法，将这一过程命名为“裂变”。哈恩与施特拉斯曼的论文于1939年1月6日刊出，迈特纳与弗里施的解释随后发表在《自然》杂志上，消息迅速传遍物理学界，多国科学家重复了实验。核裂变的发现揭示了原子能的巨大潜力，为此后的核能利用与核武器研制打开了大门；哈恩因此获得1944年诺贝尔化学奖。",
+      "also": {
+        "label": "同月另记",
+        "text": "12月23日，渔民在南非查卢姆纳河口捕到一条腔棘鱼，这种被认为已灭绝数千万年的鱼类重新进入科学视野。"
+      },
+      "image": {
+        "src": "images/1938/12.jpg",
+        "alt": "化学家奥托·哈恩的资料照片",
+        "credit": "Elsa Noréen [ 1 ]",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otto_Hahn_Nobelpreis_1945-a.jpg",
+        "posterFocus": "50% 50%"
+      }
+    }
+  ]
+}

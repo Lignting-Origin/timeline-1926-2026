@@ -1,0 +1,276 @@
+{
+  "year": 1986,
+  "volume": "百年卷",
+  "edition": "1986 年卷",
+  "intro": "世界在震荡，中国在追赶。",
+  "events": [
+    {
+      "id": "1986-01",
+      "year": 1986,
+      "month": 1,
+      "title": "挑战者号升空爆炸",
+      "quote": "向天空的每一次出发，都该被敬畏。",
+      "commenter": "贺远",
+      "commenterRole": "航天观察者",
+      "quoteSource": "original",
+      "summary": "美国东部时间1986年1月28日11时38分，“挑战者”号航天飞机从佛罗里达州肯尼迪航天中心发射升空，执行STS-51-L任务。升空约73秒后，航天飞机在约1.5万米高空解体，7名机组人员全部遇难。这是美国航天飞机首次在飞行中失事，也是“挑战者”号的第10次飞行。机组包括指令长斯科比、驾驶员史密斯、任务专家雷什尼克、麦克奈尔、鬼冢承次，以及载荷专家贾维斯和中学教师麦考利夫。麦考利夫是“太空教师”计划选出的教师，原定在太空中为全国学生授课。发射前，固体助推器承包商工程师曾对低温下的密封性能表示担忧，但发射仍按计划进行。事故调查委员会由前国务卿罗杰斯领导，同年6月9日发布报告，认定事故源于右侧固体助推器接缝处的O形密封圈在低温下失效，高温燃气外泄，引燃外贮箱并导致航天飞机解体。航天飞机计划因此停飞32个月，美国国家航空航天局对助推器设计和管理体系进行整改，直至1988年9月“发现”号才重返太空。",
+      "image": {
+        "src": "images/1986/01.jpg",
+        "alt": "1986年1月28日，“挑战者”号航天飞机从肯尼迪航天中心发射升空",
+        "credit": "Kennedy Space Center",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-02",
+      "year": 1986,
+      "month": 2,
+      "title": "瑞典首相遇刺",
+      "quote": "街头一声枪响，北欧的安宁碎了。",
+      "commenter": "周牧之",
+      "commenterRole": "国际时事评论员",
+      "quoteSource": "original",
+      "summary": "1986年2月28日深夜，瑞典首相奥洛夫·帕尔梅与妻子丽丝贝特在斯德哥尔摩市中心看完电影后步行回家，未带贴身警卫。一名枪手从背后近距离开枪，帕尔梅背部中弹，送医后不治，终年59岁；其妻受轻伤。帕尔梅是社会民主党领导人，1969年至1976年、1982年至1986年两度出任首相，曾积极参与国际调解与裁军事务。副首相英瓦尔·卡尔松于3月1日代理首相，3月15日经议会选举出任首相。帕尔梅遇刺后，瑞典举国震惊，这起案件成为瑞典战后最受关注的刑事案件之一。案件长期未破：1989年嫌疑人克里斯特·佩特松一度被判谋杀罪，后被上诉法院改判无罪；2020年6月，瑞典检方宣布结束调查，主要嫌疑人斯蒂格·恩斯特伦已于2000年去世，无法起诉，此案在瑞典社会引发长期争论。",
+      "also": {
+        "label": "同月另记",
+        "text": "2月22日至25日，菲律宾爆发“人民力量革命”，上百万民众聚集在马尼拉；2月25日，执政20年的总统马科斯流亡夏威夷，科拉松·阿基诺就任总统。"
+      },
+      "image": {
+        "src": "images/1986/02.jpg",
+        "alt": "1986年帕尔梅遇刺后，斯德哥尔摩民众在事发地附近悼念",
+        "credit": "Holger Ellgaard",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palme_Trauer_1986.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-03",
+      "year": 1986,
+      "month": 3,
+      "title": "四位科学家上书",
+      "quote": "在追赶世界的路上，先看见未来。",
+      "commenter": "顾青禾",
+      "commenterRole": "科学记者",
+      "quoteSource": "original",
+      "summary": "1986年3月3日，王大珩、王淦昌、杨嘉墀、陈芳允四位科学家联名向中共中央提交《关于跟踪研究外国战略性高技术发展的建议》，呼吁国家组织力量跟踪研究外国战略性高技术。建议提出，中国应抓住新技术革命的机会，在高技术领域占有一席之地。3月5日，邓小平在建议上批示：“这个建议十分重要，找些专家和有关负责同志讨论，提出意见，以凭决策。此事宜速作决断，不可拖延。”随后，国务院召集有关部门和200多位专家进行论证，形成《高技术研究发展计划纲要》。11月18日，中共中央、国务院转发该纲要，决定从1987年起实施。因建议提出于1986年3月，这一计划被称为“863计划”。计划最初选择生物、航天、信息、激光、自动化、能源、新材料7个领域、15个主题项目，1996年又增加海洋技术领域。四位科学家分别从事光学、核物理、空间自动控制和电子学等研究，均为中国科学院学部委员，后来均获“两弹一星”功勋奖章。",
+      "image": {
+        "src": "images/1986/03.jpg",
+        "alt": "邓小平1986年的资料照片，“863计划”因他的批示而得名",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1986-04",
+      "year": 1986,
+      "month": 4,
+      "title": "切尔诺贝利核灾难",
+      "quote": "最重的代价，由普通人默默承担。",
+      "commenter": "宋知微",
+      "commenterRole": "环境与气候记者",
+      "quoteSource": "original",
+      "summary": "1986年4月26日凌晨1时23分，苏联乌克兰加盟共和国切尔诺贝利核电站4号机组在进行一项涡轮发电机断电试验时，功率异常波动，随后发生蒸汽爆炸和堆芯火灾。爆炸掀开反应堆厂房顶盖，大量放射性物质随烟尘升入大气，扩散至白俄罗斯、俄罗斯西部及欧洲多国。4号机组是RBMK-1000型反应堆，试验在多项安全保护被切断的情况下进行。据官方通报，事故后数月内有31名电站员工和消防员死亡。普里皮亚季市约4.9万居民于4月27日下午开始疏散，1986年内周边地区共撤出约11.6万人；此后数年间，参与事故清理的军人、消防员和工作人员累计约60万人，被称为“清理人”。事故释放的放射性物质中，碘-131和铯-137对周边地区影响最大，事故后周边30公里区域被划为隔离区。苏联政府起初未及时公布信息，4月28日瑞典检测到异常辐射后，国际社会才获悉事故。1986年11月，覆盖4号机组的混凝土“石棺”封顶。事故在国际核事件分级中列为最高的7级，被普遍视为迄今最严重的核事故。",
+      "image": {
+        "src": "images/1986/04.jpg",
+        "alt": "1986年切尔诺贝利核电站4号机组爆炸后的航拍画面",
+        "credit": "IAEA Imagebank",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1986-05",
+      "year": 1986,
+      "month": 5,
+      "title": "墨西哥世界杯开幕",
+      "quote": "足球转动起来，世界暂时忘了争吵。",
+      "commenter": "阿木",
+      "commenterRole": "体育评论员",
+      "quoteSource": "original",
+      "summary": "1986年5月31日，第13届世界杯足球赛在墨西哥城阿兹特克体育场开幕，至6月29日结束。这是墨西哥继1970年后第二次承办世界杯，共有24支球队参加、进行52场比赛。24支球队分为6个小组，每组前两名和4个成绩最好的第三名晋级16强。本届主办权原属哥伦比亚，1982年哥伦比亚因经济原因放弃，墨西哥于1983年获国际足联确认接办。1985年9月，墨西哥城发生强烈地震，造成重大伤亡，震后赛事筹备加紧进行，部分球场得到修缮。本届世界杯的官方用球名为“阿兹特克”，是世界杯历史上第一款全合成材料用球；吉祥物是名为“皮克”的辣椒形象。开幕式当天，卫冕冠军意大利队与保加利亚队1比1战平。阿根廷队与意大利、保加利亚、韩国同分在A组，由队长迭戈·马拉多纳领衔，小组赛两胜一平，以小组头名出线。本届世界杯取消了第二阶段小组赛，恢复16强淘汰赛制；这一阶段自1938年后首次出现在世界杯上。",
+      "image": {
+        "src": "images/1986/05.jpg",
+        "alt": "1986年墨西哥世界杯阿兹特克体育场内的比赛场景",
+        "credit": "Carlo Fumagalli",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maradona_cup_azteca.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-06",
+      "year": 1986,
+      "month": 6,
+      "title": "上帝之手与连过五人",
+      "quote": "一半是天才，一半是争议，这就是传奇。",
+      "commenter": "唐未",
+      "commenterRole": "文化与时事评论员",
+      "quoteSource": "original",
+      "summary": "1986年6月22日，墨西哥世界杯四分之一决赛在阿兹特克体育场举行，阿根廷队2比1战胜英格兰队。第51分钟，马拉多纳在禁区内跃起争顶，用左手将球打入球门，主裁判和边裁均未发现，进球被判有效；主裁判是突尼斯人阿里·本·纳赛尔，边裁为保加利亚人多切夫。马拉多纳赛后称此球“一半是马拉多纳的头，一半是上帝的手”，“上帝之手”由此得名。仅4分钟后，马拉多纳在本方半场得球，连续带球越过英格兰队多名防守球员和门将希尔顿，将球送入网窝，这一进球后来被评为“世纪最佳进球”。英格兰队的莱因克尔在第81分钟扳回一球。这场比赛在1982年英阿马岛战争背景下备受关注。6月25日半决赛，马拉多纳再入两球，阿根廷2比0淘汰比利时；6月29日决赛，阿根廷队凭借布朗、巴尔达诺和布鲁查加的进球，以3比2击败西德队，第二次夺得世界杯冠军，马拉多纳当选赛事最佳球员。",
+      "image": {
+        "src": "images/1986/06.jpg",
+        "alt": "1986年世界杯阿根廷对英格兰比赛中，马拉多纳带球突破的画面",
+        "credit": "Dani Yako",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maradona_vs_england.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-07",
+      "year": 1986,
+      "month": 7,
+      "title": "自由女神百年庆典",
+      "quote": "一座雕像，照见移民国家的来路。",
+      "commenter": "江砚",
+      "commenterRole": "历史写作者",
+      "quoteSource": "original",
+      "summary": "1986年7月3日至6日，美国为纪念自由女神像落成百年和1984年至1986年的大修，在纽约举行“自由女神像百年庆典”（Liberty Weekend）。7月3日，里根总统在总督岛主持开幕式，法国总统密特朗出席；里根发表讲话并按下按钮，以激光点亮自由女神像火炬。7月4日，里根在“艾奥瓦”号战列舰上观看“帆船行动”舰队检阅，当晚在“肯尼迪”号航空母舰上发表讲话，纽约港举行大型烟花表演。7月5日，第一夫人南希·里根重新开放修复后的女神像供公众参观。自由女神像官方名称为“自由照耀世界”，是法国为纪念法美友谊赠送给美国的礼物，1886年10月28日落成，由法国雕塑家巴托尔迪设计，内部钢架由埃菲尔设计；1984年，自由女神像被列入联合国教科文组织《世界遗产名录》。此次大修更换了新火炬，对铜制外壳和内部钢架进行了修复。7月的庆典是百年纪念的主要活动，10月28日才是落成100周年的确切日期。美国广播公司（ABC）对庆典进行了全程转播。",
+      "image": {
+        "src": "images/1986/07.jpg",
+        "alt": "1986年7月，里根在纽约港出席自由女神像百年庆典并发表讲话",
+        "credit": "佚名",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Reagan_giving_speech_on_the_Centennial_of_the_Statue_of_Liberty,_Governor%27s_Island,_New_York,_1986.jpg",
+        "posterFocus": "50% 22%"
+      }
+    },
+    {
+      "id": "1986-08",
+      "year": 1986,
+      "month": 8,
+      "title": "尼奥斯湖毒气之夜",
+      "quote": "大自然不打招呼，人类才学会敬畏。",
+      "commenter": "宋知微",
+      "commenterRole": "环境与气候记者",
+      "quoteSource": "original",
+      "summary": "1986年8月21日晚，喀麦隆西北部的火山口湖尼奥斯湖突然喷出大量二氧化碳。该湖海拔约1100米，湖水最深约208米。湖底岩浆释放的二氧化碳不断溶入深水层，使湖水处于过饱和状态；当晚，富含二氧化碳的深层水可能在滑坡等因素触发下快速上涌，气体从湖面释放，形成比空气重的气团，沿山谷向下扩散，笼罩了湖畔的查、尼亚斯、苏布姆等村庄。由于发生在夜间，许多居民在睡梦中窒息，牲畜也大量死亡。据事后统计，约1700人死亡，另有约3500头牲畜死亡，是迄今致死人数最多的湖泊喷发灾害。1984年，邻近的莫瑙恩湖也曾发生类似喷发，造成37人死亡。尼奥斯湖与莫瑙恩湖、基伍湖被认为是世界上少数几个可能发生湖泊喷发的湖泊。为防再次喷发，2001年科学家在湖中安装排气管，将深层富含二氧化碳的水引至表层缓慢释放，2011年又增设两根排气管。此次灾害引起国际科学界对火山口湖气体喷发风险的重视，部分村庄被废弃，居民迁往高地。",
+      "image": {
+        "src": "images/1986/08.jpg",
+        "alt": "1986年尼奥斯湖灾害发生时的湖面与周边山地",
+        "credit": "United States Geological Survey",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tml15-16_Nc.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-09",
+      "year": 1986,
+      "month": 9,
+      "title": "乌拉圭回合启动",
+      "quote": "关税的墙，终要让位于货物的流动。",
+      "commenter": "梁知行",
+      "commenterRole": "经济与科技评论员",
+      "quoteSource": "original",
+      "summary": "1986年9月15日至20日，关税及贸易总协定（GATT）部长级会议在乌拉圭埃斯特角城举行。经过六天磋商，会议于9月20日通过《乌拉圭回合部长宣言》，正式启动关贸总协定主持下的第八轮多边贸易谈判，即“乌拉圭回合”。乌拉圭回合是关贸总协定主持下的最后一轮多边贸易谈判，直接催生了世界贸易组织。这是关贸总协定1948年生效以来规模最大的一轮谈判，首次将服务贸易、与贸易有关的知识产权和投资措施纳入多边规则谈判，并涉及农产品、纺织品、补贴和争端解决机制等议题。谈判历时七年多，是关贸总协定历史上持续时间最长的一轮谈判，原定于1990年结束，实际延至1993年12月15日才达成最终协议；1994年4月，各方在摩洛哥马拉喀什签署《马拉喀什协定》，世界贸易组织于1995年1月1日正式成立，取代关贸总协定。中国于1986年7月正式申请恢复关贸总协定缔约方地位，此后全面参与了乌拉圭回合谈判，但未能在这一轮谈判期间完成复关。",
+      "image": {
+        "src": "images/1986/09.jpg",
+        "alt": "1986年9月，关贸总协定部长级会议在乌拉圭埃斯特角城举行",
+        "credit": "Need4justyce",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uruguay_Round_1986.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-10",
+      "year": 1986,
+      "month": 10,
+      "title": "雷克雅未克峰会",
+      "quote": "离和平只差一步，这一步最难。",
+      "commenter": "陈屿",
+      "commenterRole": "国际关系观察者",
+      "quoteSource": "original",
+      "summary": "1986年10月11日至12日，美国总统里根与苏联领导人戈尔巴乔夫在冰岛雷克雅未克举行会晤，这是两人继1985年日内瓦会晤后的第二次会谈，地点在雷克雅未克的霍夫迪楼。双方就削减战略核武器、消除欧洲中程导弹和停止核试验等问题进行了讨论，还涉及地区冲突、人权和双边关系等议题。戈尔巴乔夫提出在10年内分阶段消除所有核武器，并主张将战略防御计划（“星球大战”计划）限制在实验室研究范围内；里根则提出在10年内消除所有弹道导弹，但拒绝放弃战略防御计划。由于在战略防御计划问题上无法达成一致，会谈在第二天结束，戈尔巴乔夫提前离开雷克雅未克，双方未发表联合声明。里根在会后表示，双方在军控问题上取得进展，但在战略防御计划上仍有分歧。这次会谈使双方在削减中程导弹问题上的立场大幅接近，为1987年12月签署《中导条约》以及此后削减战略武器条约的谈判奠定了基础。",
+      "image": {
+        "src": "images/1986/10.jpg",
+        "alt": "1986年10月，里根与戈尔巴乔夫在冰岛雷克雅未克会晤",
+        "credit": "President (1981-1989 : Reagan). White House Photographic Office. 1981-1989",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Says_Goodbye_to_Soviet_General_Secretary_Gorbachev_After_The_Last_Meeting_at_Hofdi_House_Reykjavik_Iceland_-_DPLA_-_52e614a2e7c0706a37e0b9f3a873c385.jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-11",
+      "year": 1986,
+      "month": 11,
+      "title": "伊朗门丑闻曝光",
+      "quote": "秘密一旦见光，权力就要接受追问。",
+      "commenter": "周牧之",
+      "commenterRole": "国际时事评论员",
+      "quoteSource": "original",
+      "summary": "1986年11月3日，黎巴嫩杂志《阿什·希拉》（Ash-Shiraa）报道，美国在1985年至1986年间秘密向伊朗出售武器，以换取被亲伊朗武装扣押在黎巴嫩的美国人质获释。报道披露后，美国国内舆论哗然。11月13日，里根发表全国电视讲话，承认向伊朗运送了“少量防御性武器”，但否认这是“以武器换人质”。11月25日，里根宣布国家安全事务助理波因德克斯特辞职、国家安全委员会官员诺思被解职；司法部长米斯同日透露，售武所得部分款项被转交给尼加拉瓜反政府武装“康特拉”，而国会此前已通过修正案限制向康特拉提供军事援助。此后，塔委员会于1987年2月发表报告，批评里根未对国家安全委员会工作人员加以约束；国会两院特别委员会举行听证会，于1987年11月发表报告，认为里根对事件负有“最终责任”。独立检察官的调查导致多名官员被定罪或认罪，部分判决后被上诉法院推翻；1992年12月，老布什总统赦免了包括前国防部长温伯格在内的6名涉案官员。",
+      "image": {
+        "src": "images/1986/11.jpg",
+        "alt": "1987年，奥利弗·诺思出席国会伊朗门事件听证会",
+        "credit": "Series: Reagan White House Photographs, 1/20/1981 - 1/20/1989 Collection: Whi…",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_meets_with_aides_on_Iran-Contra_(cropped).jpg",
+        "posterFocus": "50% 50%"
+      }
+    },
+    {
+      "id": "1986-12",
+      "year": 1986,
+      "month": 12,
+      "title": "萨哈罗夫返莫斯科",
+      "quote": "一个人的坚持，让铁幕透进光。",
+      "commenter": "江砚",
+      "commenterRole": "历史写作者",
+      "quoteSource": "original",
+      "summary": "1986年12月16日，苏共中央总书记戈尔巴乔夫从莫斯科打电话给流放在高尔基市（今下诺夫哥罗德）的物理学家萨哈罗夫，通知他可以返回莫斯科。12月19日，萨哈罗夫与妻子博内尔回到莫斯科，结束近七年的流放生活。萨哈罗夫1921年生于莫斯科，是苏联氢弹研制的主要参与者之一，后长期呼吁核裁军与保障人权，1975年获诺贝尔和平奖。1968年，他发表《关于进步、和平共处与思想自由》一文，呼吁缓和与思想自由，此后逐渐与苏联官方决裂；1970年，他与志同道合者共同创立莫斯科人权委员会。1979年12月苏联出兵阿富汗后，他公开谴责这一行动。1980年1月，他被剥夺“社会主义劳动英雄”称号及多项荣誉，并被强制迁往高尔基市，此后行动和通信受到严格限制，并多次绝食抗议。返回莫斯科后，萨哈罗夫继续参与公共活动，1989年3月当选苏联人民代表，同年12月14日因心脏病发作逝世。",
+      "image": {
+        "src": "images/1986/12.jpg",
+        "alt": "物理学家萨哈罗夫1986年的资料照片",
+        "credit": "Vladimir Fedorenko / Владимир Федоренко",
+        "dateLabel": "资料图",
+        "kind": "file",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:RIAN_archive_25981_Academician_Sakharov.jpg",
+        "posterFocus": "50% 50%"
+      }
+    }
+  ]
+}

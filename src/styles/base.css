@@ -1,0 +1,221 @@
+/* ---------------------------------------------------------------------------
+   人间月历 · base tokens, reset, shared atoms
+   --------------------------------------------------------------------------- */
+:root {
+  --ink: #241b13;
+  --ink-soft: #554535;
+  --ink-faint: #87745e;
+  --paper: #e9dfca;
+  --paper-light: #f4ecdb;
+  --paper-deep: #d6c3a1;
+  --red: #a13728;
+  --red-deep: #7d291e;
+  --gold: #c9a35c;
+  --gold-light: #e3c68f;
+  --forest: #1e2c24;
+  --forest-deep: #101a14;
+  --desk: #120d0a;
+  --cream: #f0e7d5;
+  --cream-soft: #cdbda6;
+  --cream-faint: #9e8c75;
+
+  --font-serif: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', serif;
+  --font-hand: 'Ma Shan Zheng', 'Kaiti SC', 'STKaiti', 'KaiTi', cursive;
+  --font-latin: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+
+  --ease-out: cubic-bezier(0.16, 0.84, 0.3, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E");
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--desk);
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root {
+  height: 100%;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: rgba(161, 55, 40, 0.25);
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  margin: 0 2px;
+  border: 1px solid rgba(60, 43, 25, 0.28);
+  border-bottom-width: 2px;
+  border-radius: 3px;
+  background: rgba(255, 251, 240, 0.42);
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 0 2px;
+  border-bottom: 1px solid transparent;
+  font-size: 12.5px;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+  transition: color 0.25s var(--ease-soft), border-color 0.25s var(--ease-soft);
+}
+
+.text-link:hover {
+  border-bottom-color: currentColor;
+}
+
+.text-link-dark {
+  color: #c7b69d;
+}
+
+.text-link-dark:hover {
+  color: var(--gold-light);
+}
+
+.text-link-light {
+  color: var(--cream-soft);
+}
+
+.text-link-light:hover {
+  color: var(--gold-light);
+}
+
+/* Red “珍藏” seal — shared by paused photo & archive card */
+.seal-stamp {
+  --seal-size: 70px;
+  display: inline-grid;
+  place-items: center;
+  width: var(--seal-size);
+  height: var(--seal-size);
+  border-radius: 50%;
+  border: 2.5px solid currentColor;
+  box-shadow:
+    inset 0 0 0 3px rgba(243, 234, 216, 0.55),
+    inset 0 0 0 4.5px currentColor;
+  color: var(--red);
+  background: rgba(243, 234, 216, 0.28);
+  font-family: var(--font-serif);
+  font-weight: 900;
+  font-size: calc(var(--seal-size) * 0.255);
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-align: center;
+  transform: rotate(-8deg);
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+  user-select: none;
+  pointer-events: none;
+}
+
+.seal-text {
+  display: block;
+  transform: translateY(0.04em);
+}
+
+/* Shared keyframes */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes sealIn {
+  0% { opacity: 0; transform: scale(2.1) rotate(-22deg); }
+  62% { opacity: 0.94; transform: scale(0.92) rotate(-6deg); }
+  100% { opacity: 0.9; transform: scale(1) rotate(-8deg); }
+}
+
+@keyframes sealPop {
+  0% { transform: scale(0.82) rotate(-6deg); }
+  55% { transform: scale(1.08) rotate(-7deg); }
+  100% { transform: scale(1) rotate(-6deg); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
