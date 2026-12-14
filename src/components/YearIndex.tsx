@@ -1,53 +1,58 @@
 import { useEffect, useState } from 'react'
-import { YEARS } from '../data/events'
-import { decadeLabel, decadeOf } from '../lib/years'
+import { VOLUME_GROUPS, groupOfYear, type VolumeGroup } from '../data/volumes'
 
 interface YearIndexProps {
   selectedYear: number
   onSelect: (year: number) => void
+  onSelectVolume?: (group: VolumeGroup) => void
   className?: string
 }
 
 /**
- * A small card-catalogue index: decade tabs on top, ten year tickets below.
- * Used both on the cover and in the “换卷” dialog while playing.
+ * Five 20-year volumes on top; the selected volume's twenty years below.
+ * In the cover picker clicking a volume tab selects it; in the "换卷" dialog
+ * the tab only browses and a year ticket commits the jump.
  */
-export function YearIndex({ selectedYear, onSelect, className = '' }: YearIndexProps) {
-  const [decade, setDecade] = useState(() => decadeOf(selectedYear))
+export function YearIndex({ selectedYear, onSelect, onSelectVolume, className = '' }: YearIndexProps) {
+  const selectedGroup = groupOfYear(selectedYear)
+  const [viewIndex, setViewIndex] = useState(selectedGroup.index)
 
   useEffect(() => {
-    setDecade(decadeOf(selectedYear))
-  }, [selectedYear])
+    setViewIndex(selectedGroup.index)
+  }, [selectedGroup.index])
 
-  const decades = Array.from(new Set(YEARS.map(decadeOf)))
-  const years = YEARS.filter((year) => decadeOf(year) === decade)
+  const group = VOLUME_GROUPS[viewIndex] ?? selectedGroup
 
   return (
     <div className={`year-index ${className}`.trim()}>
-      <div className="year-decades" role="group" aria-label="按年代筛选">
-        {decades.map((d) => (
+      <div className="volume-tabs" role="group" aria-label="按卷筛选">
+        {VOLUME_GROUPS.map((g) => (
           <button
-            key={d}
+            key={g.id}
             type="button"
-            className={`year-decade ${d === decade ? 'is-active' : ''}`}
-            aria-pressed={d === decade}
-            onClick={() => setDecade(d)}
+            className={`volume-tab ${g.index === viewIndex ? 'is-active' : ''}`}
+            aria-pressed={g.index === viewIndex}
+            onClick={() => {
+              setViewIndex(g.index)
+              onSelectVolume?.(g)
+            }}
           >
-            {decadeLabel(d)}
+            <span className="volume-tab-name">{g.title}</span>
+            <span className="volume-tab-range">{g.start}—{g.end}</span>
           </button>
         ))}
       </div>
-      <div className="year-grid" role="group" aria-label={`${decade} 年代的年份`}>
-        {years.map((year) => (
+      <div className="year-grid" role="group" aria-label={`${group.title} ${group.start}—${group.end} 的年份`}>
+        {group.years.map((v) => (
           <button
-            key={year}
+            key={v.year}
             type="button"
-            className={`year-ticket ${year === selectedYear ? 'is-selected' : ''}`}
-            aria-pressed={year === selectedYear}
-            aria-label={`${year} 年卷${year === selectedYear ? '，当前已选' : ''}`}
-            onClick={() => onSelect(year)}
+            className={`year-ticket ${v.year === selectedYear ? 'is-selected' : ''}`}
+            aria-pressed={v.year === selectedYear}
+            aria-label={`${v.year} 年${v.year === selectedYear ? '，当前已选' : ''}`}
+            onClick={() => onSelect(v.year)}
           >
-            {year}
+            {v.year}
           </button>
         ))}
       </div>

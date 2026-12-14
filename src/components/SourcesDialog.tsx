@@ -1,16 +1,16 @@
 import { useEffect, useRef } from 'react'
-import type { YearVolume } from '../data/types'
+import type { VolumeGroup } from '../data/volumes'
 import { CloseIcon } from './Icons'
 
 interface SourcesDialogProps {
   open: boolean
   onClose: () => void
-  volume: YearVolume
+  group: VolumeGroup
   totalLikedCount: number
   onClearLikes: () => void
 }
 
-export function SourcesDialog({ open, onClose, volume, totalLikedCount, onClearLikes }: SourcesDialogProps) {
+export function SourcesDialog({ open, onClose, group, totalLikedCount, onClearLikes }: SourcesDialogProps) {
   const closeRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
@@ -32,7 +32,7 @@ export function SourcesDialog({ open, onClose, volume, totalLikedCount, onClearL
 
   if (!open) return null
 
-  const events = volume.events
+  const events = group.events
   const realQuotes = events.filter((e) => e.quoteSource === 'real').length
   const editorialQuotes = events.length - realQuotes
 
@@ -47,7 +47,7 @@ export function SourcesDialog({ open, onClose, volume, totalLikedCount, onClearL
       >
         <header className="dialog-head">
           <div>
-            <p className="dialog-kicker">档案与说明 · {volume.edition}</p>
+            <p className="dialog-kicker">档案与说明 · {group.title} {group.start}—{group.end}</p>
             <h2 id="sources-title">影像与资料来源</h2>
           </div>
           <button type="button" className="dialog-close" onClick={onClose} aria-label="关闭资料来源" ref={closeRef}>
@@ -57,19 +57,13 @@ export function SourcesDialog({ open, onClose, volume, totalLikedCount, onClearL
 
         <div className="dialog-body">
           <section>
-            <h3>关于《人间月历》百年卷</h3>
+            <h3>关于《人间月历》百年五卷</h3>
             <p>
-              《人间月历》收录 1926—2026 年每个月最值得被记住的一件事：一年一卷，共 101 卷、1212 个月。每个月以一件主事件作为画面与标题，同月其它重要事件记入“同月另记”，完整保留在暂停后的档案页中。当前打开的是 {volume.edition}，共 {events.length} 个月、{events.length} 个瞬间。
+              《人间月历》收录 1927—2026 年每个月最值得被记住的一件事：每 20 年一卷，共 5 卷、100 个年份、1200 个月。每个月以一件主事件作为画面与标题，同月其它重要事件记入“同月另记”，完整保留在暂停后的档案页中。当前打开的是{group.title}（{group.start}—{group.end}），共 {events.length} 个月、{events.length} 个瞬间。
             </p>
-            {volume.year === 2026 ? (
-              <p>
-                事件始末综合新华社、央视新闻、光明日报、中国新闻网、澎湃新闻、证券时报、IT 之家等公开报道整理，仅作客观信息梳理，不代替权威发布；人物引语与数据以原始报道为准。
-              </p>
-            ) : (
-              <p>
-                事件始末依据英文与中文维基百科年度大事记、公开史料及权威媒体报道整理，仅作客观历史信息梳理，不代替权威史学著述；人数、日期与引语以可核实的公开史料为准，有争议之处保留限定语。
-              </p>
-            )}
+            <p>
+              事件始末综合公开史料与权威媒体报道整理，仅作客观历史信息梳理，不代替权威发布或史学著述；人数、日期与引语以可核实的公开史料为准，有争议之处保留限定语。
+            </p>
           </section>
 
           <section>
@@ -88,13 +82,13 @@ export function SourcesDialog({ open, onClose, volume, totalLikedCount, onClearL
           <section>
             <h3>影像来源与授权</h3>
             <p className="dialog-note">
-              图片均取自 Wikimedia Commons 等公共档案，按各自授权使用，并保留作者、来源与授权信息。标注“资料图”的照片并非事件当日画面，而是与事件直接相关的真实历史影像（人物、地点、文件或档案照片）；年代久远或现场照片未进入公有领域的事件，只能以相关资料图呈现。
+              最早的 9 卷图片来自 NASA、白宫、Wikimedia Commons 等公共档案；其后补齐的年份，图片来自国内可访问的 360 图片检索与百度百科词条主图，统一标注“资料图”，并保留来源页链接。标注为“资料图”的照片不一定拍摄于事件当日，仅作相关历史影像使用。授权情况以来源页为准，未逐张核实，公开分发前请复核。
             </p>
             <ol className="credit-list">
               {events.map((ev) => (
                 <li key={ev.id}>
                   <div className="credit-head">
-                    <span className="credit-month">{String(ev.month).padStart(2, '0')} 月 · {ev.title}</span>
+                    <span className="credit-month">{ev.year}.{String(ev.month).padStart(2, '0')} · {ev.title}</span>
                     {ev.image.kind === 'file' && <span className="credit-tag">资料图</span>}
                   </div>
                   <p className="credit-line">
@@ -104,7 +98,7 @@ export function SourcesDialog({ open, onClose, volume, totalLikedCount, onClearL
                     授权：
                     <a href={ev.image.licenseUrl} target="_blank" rel="noreferrer noopener">{ev.image.license}</a>
                     <span className="credit-dot">·</span>
-                    <a href={ev.image.sourceUrl} target="_blank" rel="noreferrer noopener">查看原始文件页</a>
+                    <a href={ev.image.sourceUrl} target="_blank" rel="noreferrer noopener">查看来源页</a>
                   </p>
                   <p className="credit-desc">{ev.image.alt}</p>
                 </li>

@@ -7,6 +7,7 @@ import './styles/intro.css'
 import './styles/player.css'
 import './styles/ending.css'
 import './styles/dialog.css'
+import './styles/features.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

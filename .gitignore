@@ -5,3 +5,5 @@ dist/
 .DS_Store
 *.local
 nohup.out
+.codegraph/
+.deepseek-harness/

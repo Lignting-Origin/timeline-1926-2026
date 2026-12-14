@@ -1,20 +1,28 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { ALL_EVENT_IDS, DEFAULT_YEAR, VOLUMES, getVolume, nextYearOf } from './data/events'
+import { ALL_EVENT_IDS, DEFAULT_YEAR, getVolume } from './data/events'
+import { VOLUME_GROUPS, firstIndexInGroup, groupByIndex, groupOfYear, type VolumeGroup } from './data/volumes'
 import { assetUrl } from './lib/assets'
+import { bgm } from './lib/bgm'
 import { DEFAULT_SPEED_INDEX, SPEEDS } from './lib/constants'
 import { clearStoredLikes, loadLikes, saveLikes } from './lib/storage'
 import { EndingScreen } from './components/EndingScreen'
+import { ExportVideoDialog } from './components/ExportVideoDialog'
 import { IntroScreen } from './components/IntroScreen'
+import { LikesReportDialog } from './components/LikesReportDialog'
+import { MusicButton } from './components/MusicButton'
 import { PlayerScreen, type Direction } from './components/PlayerScreen'
 import { SourcesDialog } from './components/SourcesDialog'
 import { YearDialog } from './components/YearDialog'
+import { YearOverviewDialog } from './components/YearOverviewDialog'
 
 type Phase = 'intro' | 'playing' | 'ended'
 
-const INITIAL_YEAR = (getVolume(DEFAULT_YEAR) ?? VOLUMES[0]).year
+const INITIAL_YEAR = getVolume(DEFAULT_YEAR) ? DEFAULT_YEAR : 2026
+const INITIAL_GROUP = groupOfYear(INITIAL_YEAR)
 
 export default function App() {
   const [phase, setPhase] = useState<Phase>('intro')
+  const [groupIndex, setGroupIndex] = useState(INITIAL_GROUP.index)
   const [year, setYear] = useState(INITIAL_YEAR)
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
@@ -24,10 +32,16 @@ export default function App() {
   const [toast, setToast] = useState<string | null>(null)
   const [sourcesOpen, setSourcesOpen] = useState(false)
   const [yearDialogOpen, setYearDialogOpen] = useState(false)
+  const [overviewOpen, setOverviewOpen] = useState(false)
+  const [reportOpen, setReportOpen] = useState(false)
+  const [exportOpen, setExportOpen] = useState(false)
   const toastTimer = useRef<number | null>(null)
 
-  const volume = getVolume(year) ?? VOLUMES[0]
-  const events = volume.events
+  const group = groupByIndex(groupIndex)
+  const events = group.events
+  const volume = getVolume(year) ?? group.years[group.years.length - 1] ?? group.years[0]
+  const currentEvent = events[index] ?? events[0]
+  const anyDialogOpen = sourcesOpen || yearDialogOpen || overviewOpen || reportOpen || exportOpen
 
   const showToast = useCallback((message: string) => {
     setToast(message)
@@ -46,17 +60,19 @@ export default function App() {
     saveLikes(likedIds)
   }, [likedIds])
 
-  // Warm the browser cache for every photo of the selected volume while the cover is on screen.
+  // Warm the cache for the selected year's twelve photographs while on the cover.
   useEffect(() => {
-    for (const ev of events) {
+    if (phase !== 'intro') return
+    for (const ev of volume.events) {
       const img = new Image()
       img.src = assetUrl(ev.image.src)
     }
-  }, [events])
+  }, [phase, volume])
 
-  // Auto-advance. Changing speed, navigating or opening the year dialog resets the timer.
+  // Auto-advance across the whole 240-page volume. Changing speed, navigating or
+  // opening a dialog resets the timer.
   useEffect(() => {
-    if (phase !== 'playing' || paused || yearDialogOpen) return
+    if (phase !== 'playing' || paused || anyDialogOpen) return
     const id = window.setTimeout(() => {
       if (index >= events.length - 1) {
         setPaused(false)
@@ -67,7 +83,7 @@ export default function App() {
       }
     }, SPEEDS[speedIndex] * 1000)
     return () => window.clearTimeout(id)
-  }, [phase, paused, index, speedIndex, yearDialogOpen, events.length])
+  }, [phase, paused, index, speedIndex, anyDialogOpen, events.length])
 
   // If the tab is hidden mid-show, stop the clock rather than skipping pages unseen.
   useEffect(() => {
@@ -79,26 +95,61 @@ export default function App() {
     return () => document.removeEventListener('visibilitychange', onVisibility)
   }, [phase])
 
-  /** Begin a fresh screening of the chosen year from January, at the default pace. */
-  const startYear = useCallback((targetYear: number) => {
-    if (!getVolume(targetYear)) return
-    setYear(targetYear)
+  const closeAllDialogs = useCallback(() => {
+    setSourcesOpen(false)
+    setYearDialogOpen(false)
+    setOverviewOpen(false)
+    setReportOpen(false)
+    setExportOpen(false)
+  }, [])
+
+  /** Start a volume from its first page (1927 January, 1947 January, …). */
+  const startGroup = useCallback((g: VolumeGroup) => {
+    setGroupIndex(g.index)
+    setYear(g.years[g.years.length - 1]?.year ?? g.start)
     setIndex(0)
     setPaused(false)
     setSpeedIndex(DEFAULT_SPEED_INDEX)
     setDirection('next')
     setToast(null)
-    setYearDialogOpen(false)
+    closeAllDialogs()
     setPhase('playing')
-  }, [])
+    void bgm.start().catch(() => undefined)
+  }, [closeAllDialogs])
 
   const startPlaying = useCallback(() => {
-    startYear(volume.year)
-  }, [startYear, volume.year])
+    startGroup(group)
+  }, [startGroup, group])
+
+  /** Jump to the first month of a chosen year (switches volume if necessary). */
+  const startFromYear = useCallback((targetYear: number) => {
+    if (!getVolume(targetYear)) return
+    const g = groupOfYear(targetYear)
+    setGroupIndex(g.index)
+    setYear(targetYear)
+    setIndex(firstIndexInGroup(g, targetYear))
+    setPaused(false)
+    setSpeedIndex(DEFAULT_SPEED_INDEX)
+    setDirection('next')
+    setToast(null)
+    closeAllDialogs()
+    setPhase('playing')
+    void bgm.start().catch(() => undefined)
+  }, [closeAllDialogs])
 
   const selectCoverYear = useCallback((targetYear: number) => {
     if (!getVolume(targetYear)) return
+    const g = groupOfYear(targetYear)
+    setGroupIndex(g.index)
     setYear(targetYear)
+    setIndex(0)
+    setPaused(false)
+    setToast(null)
+  }, [])
+
+  const selectCoverVolume = useCallback((g: VolumeGroup) => {
+    setGroupIndex(g.index)
+    setYear(g.years[g.years.length - 1]?.year ?? g.start)
     setIndex(0)
     setPaused(false)
     setToast(null)
@@ -109,11 +160,15 @@ export default function App() {
     setIndex(0)
     setPaused(false)
     setToast(null)
-    setYearDialogOpen(false)
-  }, [])
+    closeAllDialogs()
+  }, [closeAllDialogs])
 
   const togglePause = useCallback(() => {
     setPaused((p) => !p)
+  }, [])
+
+  const pauseOnly = useCallback(() => {
+    setPaused(true)
   }, [])
 
   const goPrev = useCallback(() => {
@@ -164,23 +219,30 @@ export default function App() {
     if (wasLiked) next.delete(id)
     else next.add(id)
     setLikedIds(next)
-    showToast(wasLiked ? '已取下这枚珍藏印' : '已盖上珍藏印 · 会印进你的纪念卡')
+    showToast(wasLiked ? '已取下这枚珍藏印' : '已盖上珍藏印 · 会印进你的文字切片')
   }, [likedIds, showToast])
 
   const clearLikes = useCallback(() => {
     if (likedIds.size === 0) return
-    const confirmed = window.confirm('清空本机保存的全部珍藏记录？所有年份卷纪念卡上的印章都会一并消失。')
+    const confirmed = window.confirm('清空本机保存的全部珍藏记录？所有年份的报告与关键词云都会一并清空。')
     if (!confirmed) return
     setLikedIds(new Set())
     clearStoredLikes()
   }, [likedIds])
 
-  // Keyboard: Space pause/resume, ↑/↓ (and ←/→) prev/next, L toggle stamp while paused, Esc resume.
+  // Keyboard: Space pause/resume, ↑/↓ ←/→ pages, L stamp while paused, Esc back to cover.
   useEffect(() => {
-    if (phase !== 'playing' || yearDialogOpen) return
+    if (phase === 'intro') return
     const onKey = (e: KeyboardEvent) => {
       if (e.ctrlKey || e.metaKey || e.altKey) return
       const key = e.key
+      if (key === 'Escape') {
+        if (anyDialogOpen) return
+        e.preventDefault()
+        if (phase === 'playing' || phase === 'ended') goHome()
+        return
+      }
+      if (phase !== 'playing' || anyDialogOpen) return
       if (e.code === 'Space' || key === ' ') {
         e.preventDefault()
         if (!e.repeat) togglePause()
@@ -192,42 +254,45 @@ export default function App() {
         if (!e.repeat) goNext()
       } else if ((key === 'l' || key === 'L') && paused) {
         e.preventDefault()
-        if (!e.repeat) toggleLike(events[index].id)
-      } else if (key === 'Escape' && paused) {
-        e.preventDefault()
-        setPaused(false)
+        if (!e.repeat) toggleLike(currentEvent.id)
       }
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [phase, paused, index, togglePause, goPrev, goNext, toggleLike, yearDialogOpen, events])
+  }, [phase, paused, currentEvent, togglePause, goPrev, goNext, toggleLike, anyDialogOpen, goHome])
 
   const openSources = useCallback(() => setSourcesOpen(true), [])
   const closeSources = useCallback(() => setSourcesOpen(false), [])
   const openYears = useCallback(() => setYearDialogOpen(true), [])
   const closeYears = useCallback(() => setYearDialogOpen(false), [])
   const switchYearFromPlayer = useCallback((targetYear: number) => {
-    startYear(targetYear)
-  }, [startYear])
+    startFromYear(targetYear)
+  }, [startFromYear])
 
   const totalLikedCount = useMemo(() => likedIds.size, [likedIds])
-  const nextYear = nextYearOf(volume.year)
+  const nextGroup = VOLUME_GROUPS[group.index + 1] ?? null
 
   return (
     <>
+      <MusicButton />
       {phase === 'intro' && (
         <IntroScreen
+          group={group}
           volume={volume}
           totalLikedCount={totalLikedCount}
           onSelectYear={selectCoverYear}
+          onSelectVolume={selectCoverVolume}
           onStart={startPlaying}
           onOpenSources={openSources}
           onClearLikes={clearLikes}
+          onOpenOverview={() => setOverviewOpen(true)}
+          onOpenReport={() => setReportOpen(true)}
+          onExportVideo={() => setExportOpen(true)}
         />
       )}
       {phase === 'playing' && (
         <PlayerScreen
-          volume={volume}
+          group={group}
           events={events}
           index={index}
           paused={paused}
@@ -236,6 +301,7 @@ export default function App() {
           direction={direction}
           toast={toast}
           onTogglePause={togglePause}
+          onPause={pauseOnly}
           onPrev={goPrev}
           onNext={goNext}
           onSlower={slowDown}
@@ -247,12 +313,12 @@ export default function App() {
       )}
       {phase === 'ended' && (
         <EndingScreen
-          volume={volume}
+          group={group}
           likedIds={likedIds}
-          nextYear={nextYear}
+          nextGroup={nextGroup}
           onReplay={startPlaying}
           onHome={goHome}
-          onNextVolume={nextYear !== null ? () => startYear(nextYear) : undefined}
+          onNextVolume={nextGroup ? () => startGroup(nextGroup) : undefined}
           onOpenSources={openSources}
           onClearLikes={clearLikes}
         />
@@ -260,15 +326,32 @@ export default function App() {
       <SourcesDialog
         open={sourcesOpen}
         onClose={closeSources}
-        volume={volume}
+        group={group}
         totalLikedCount={totalLikedCount}
         onClearLikes={clearLikes}
       />
       <YearDialog
         open={yearDialogOpen}
-        selectedYear={volume.year}
+        selectedYear={currentEvent?.year ?? year}
         onClose={closeYears}
         onSelect={switchYearFromPlayer}
+      />
+      <YearOverviewDialog
+        open={overviewOpen}
+        initialYear={volume.year}
+        likedIds={likedIds}
+        onClose={() => setOverviewOpen(false)}
+        onStartYear={(targetYear) => { setOverviewOpen(false); startFromYear(targetYear) }}
+      />
+      <LikesReportDialog
+        open={reportOpen}
+        likedIds={likedIds}
+        onClose={() => setReportOpen(false)}
+      />
+      <ExportVideoDialog
+        open={exportOpen}
+        group={group}
+        onClose={() => setExportOpen(false)}
       />
     </>
   )

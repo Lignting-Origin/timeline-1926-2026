@@ -345,6 +345,7 @@
 /* ----- Copy -------------------------------------------------------------- */
 .intro-copy {
   max-width: 620px;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -419,6 +420,7 @@
 
 .intro-trial {
   margin-top: clamp(16px, 2.4vh, 26px);
+  min-width: 0;
   width: 100%;
   max-width: 560px;
   padding: 11px 0 12px 16px;
@@ -479,10 +481,13 @@
   margin-top: 9px;
   width: 100%;
   max-width: 560px;
+  min-width: 0;
 }
 
 .year-decades {
   display: flex;
+  max-width: 100%;
+  min-width: 0;
   gap: 2px;
   padding-bottom: 5px;
   overflow-x: auto;
@@ -741,7 +746,7 @@
   }
 
   .intro-inner {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     align-items: start;
     gap: 30px;
     max-width: 720px;

@@ -45,7 +45,7 @@ export function YearDialog({ open, selectedYear, onClose, onSelect }: YearDialog
       >
         <header className="dialog-head">
           <div>
-            <p className="dialog-kicker">百年百卷 · 换卷</p>
+            <p className="dialog-kicker">百年五卷 · 换卷 / 选年</p>
             <h2 id="year-dialog-title">选一卷，继续翻</h2>
           </div>
           <button type="button" className="dialog-close" onClick={onClose} aria-label="关闭年份选择" ref={closeRef}>
@@ -55,7 +55,7 @@ export function YearDialog({ open, selectedYear, onClose, onSelect }: YearDialog
 
         <div className="dialog-body">
           <p className="year-dialog-note">
-            {SITE.startYear}—{SITE.endYear}，一年一卷，每卷十二个月。选定后将从头放映该年，共 {YEARS.length} 卷可选。
+            {SITE.startYear}—{SITE.endYear}，每 20 年一卷，共 5 卷、{YEARS.length} 个年份、{YEARS.length * 12} 个月。选定年份后，将从该年一月接着放映。
           </p>
           <YearIndex className="year-index-dialog" selectedYear={selectedYear} onSelect={onSelect} />
         </div>
